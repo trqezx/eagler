@@ -3,7 +3,7 @@
 # ─────────────────────────────────────────────
 #  Configuration
 # ─────────────────────────────────────────────
-BASE="/home/rxqtzx-byte/Mserver"
+BASE="$(cd "$(dirname "$0")" && pwd)"
 LOG="$BASE/stop.log"
 
 declare -A STOP_CMDS=(
@@ -95,11 +95,11 @@ do_shutdown() {
 }
 
 do_backup() {
-  local dest="/home/rxqtzx-byte/Mserver/backup"
+  local dest="$BASE/backup"
   local filename="world_$(date '+%Y%m%d_%H%M%S').zip"
   mkdir -p "$dest"
   echo "  Backing up world files..."
-  ( cd /home/rxqtzx-byte/Mserver/server && zip -r "$dest/$filename" world world_nether world_the_end )
+  ( cd "$BASE/server" && zip -r "$dest/$filename" world world_nether world_the_end )
   local exit_code=$?
   if (( exit_code == 0 )); then
     log "Backup saved to $dest/$filename"
