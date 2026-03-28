@@ -1,0 +1,141 @@
+[2026/03/24 13:06:35]: §9          __             _       
+[2026/03/24 13:06:35]: §9  _ __   / /  ___   __ _(_)_ __  
+[2026/03/24 13:06:35]: §9 | '_ \ / /  / _ \ / _` | | '_ \ 
+[2026/03/24 13:06:35]: §9 | | | / /__| (_) | (_| | | | | |
+[2026/03/24 13:06:35]: §9 |_| |_\____/\___/ \__, |_|_| |_|
+[2026/03/24 13:06:35]: §9                  |___/            
+[2026/03/24 13:06:35]: §9 By: www.nickuc.com - V 10.4.27
+[2026/03/24 13:06:35]: §9 
+[2026/03/24 13:06:35]: §3[nLogin] [DEBUG] All settings were loaded in 138 ms.
+[2026/03/24 13:06:35]: §3[nLogin] [DEBUG] Loading the messages_en.yml message file...
+[2026/03/24 13:06:35]: §3[nLogin] [DEBUG] All plugin messages were loaded in 57 ms (languageByClient=false).
+[2026/03/24 13:06:35]: §3[nLogin] [DEBUG] All proxy settings were loaded in 12 ms.
+[2026/03/24 13:06:35]: §3[nLogin] [DEBUG] Loading database...
+[2026/03/24 13:06:35]: §3[nLogin] [DEBUG] Starting logger filter...
+[2026/03/24 13:06:40]: 
+[2026/03/24 13:06:40]:  §bThank you so much for choosing nLogin! §4<3
+[2026/03/24 13:06:40]: 
+[2026/03/24 13:06:40]:  §4For your safety, please read the message below:
+[2026/03/24 13:06:40]:   §cNever download nLogin from unknown sources.
+[2026/03/24 13:06:40]:   §cA modified version may contain malicious software.
+[2026/03/24 13:06:41]: 
+[2026/03/24 13:06:41]:  §3Trusted sources:
+[2026/03/24 13:06:41]:   §bwww.nickuc.com
+[2026/03/24 13:06:41]:   §bwww.github.com/nickuc
+[2026/03/24 13:06:41]:   §bOpeNLogin installer (from Spigot or GitHub)
+[2026/03/24 13:06:41]: 
+[2026/03/24 13:06:41]:  §3Official support channels:
+[2026/03/24 13:06:41]:   §bDiscord group: §fwww.nickuc.com/discord
+[2026/03/24 13:06:41]:   §bDocumentation: §fdocs.nickuc.com/nlogin/
+[2026/03/24 13:06:41]:   §bEmail: §fsupport@nickuc.com
+[2026/03/24 13:06:41]:   §bYouTube: §fyoutube.com/nickuc
+[2026/03/24 13:06:41]: 
+[2026/03/24 13:06:41]:  §eTo remove this warning, log in with "nlogin.admin" permission on the server
+[2026/03/24 13:06:41]:  §eand click the "Setup plugin" button to configure your plugin.
+[2026/03/24 13:06:41]: 
+[2026/03/24 13:07:25]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'culo', `unique_id` = 0b589591dabb31c7b769bb6a00ba85ac,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$nFSGl7IWtSJwaTDCZLs.LeKB3jmziD8t1LtEp0cYxpIWz7WLP8YTW', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-20 13:22:37.878, `last_seen` = 2026-03-24 13:07:25.787, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 2" (applied to [last_ip, last_seen, settings] columns)
+[2026/03/24 13:07:25]: [nLogin] The user culo has successfully logged in.
+[2026/03/24 13:13:53]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "INSERT INTO `nlogin` (`last_name`, `unique_id`, `mojang_id`, `bedrock_id`, `password`, `last_ip`, `creation_date`, `last_seen`, `email`, `discord`, `settings`) VALUES ('PolloCulo', c33243a9d76232c892c924d8e1a9b683, null, null, '$2a$10$o2JoCNCNrzmlG7cqEtEprO1bFi4.ur8VXyBH3JhWaF36Ds2ZsYBO.', '127.0.0.1', '2026-03-24 13:13:53.609', '2026-03-24 13:13:53.609', null, null, '{"settings":[{"value":true,"key":"force-invalid-session"}],"version":0}')" (applied to all columns)
+[2026/03/24 13:13:53]: [nLogin] The user PolloCulo has successfully registered.
+[2026/03/24 13:22:38]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'PolloCulo', `unique_id` = c33243a9d76232c892c924d8e1a9b683,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$o2JoCNCNrzmlG7cqEtEprO1bFi4.ur8VXyBH3JhWaF36Ds2ZsYBO.', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-24 13:13:53.609, `last_seen` = 2026-03-24 13:22:38.764, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":true,"key":"force-invalid-session"},{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 7" (applied to [last_seen, settings] columns)
+[2026/03/24 13:23:24]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'ViggViggNigga', `unique_id` = 54c1e0426147396b9a824bff885b6c93,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$pt8insIY2OaPh7sRpAF4.uYrHHnKHPjTgq.w/Cl81xoJ2fiMM02JO', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-23 13:31:27.934, `last_seen` = 2026-03-24 13:23:24.674, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 5" (applied to [last_ip, last_seen, settings] columns)
+[2026/03/24 13:23:24]: [nLogin] The user ViggViggNigga has successfully logged in.
+[2026/03/24 13:23:55]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'ViggViggNigga', `unique_id` = 54c1e0426147396b9a824bff885b6c93,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$pt8insIY2OaPh7sRpAF4.uYrHHnKHPjTgq.w/Cl81xoJ2fiMM02JO', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-23 13:31:27.934, `last_seen` = 2026-03-24 13:23:55.116, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 5" (applied to [last_seen, settings] columns)
+[2026/03/24 13:24:28]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'PolloCulo', `unique_id` = c33243a9d76232c892c924d8e1a9b683,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$o2JoCNCNrzmlG7cqEtEprO1bFi4.ur8VXyBH3JhWaF36Ds2ZsYBO.', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-24 13:13:53.609, `last_seen` = 2026-03-24 13:24:28.419, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 7" (applied to [last_ip, last_seen, settings] columns)
+[2026/03/24 13:24:28]: [nLogin] The user PolloCulo has successfully logged in.
+[2026/03/24 13:30:56]: §4[nLogin] [ERROR] §cCould not update culo account's 1354208627 [write fail?]
+org.sqlite.SQLiteException: [SQLITE_READONLY_DBMOVED] The database file has been moved since it was opened (attempt to write a readonly database)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.execute(DB.java:988)
+	at org.sqlite.core.DB.executeUpdate(DB.java:1054)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.lambda$executeLargeUpdate$2(JDBC3PreparedStatement.java:129)
+	at org.sqlite.jdbc3.JDBC3Statement.withConnectionTimeout(JDBC3Statement.java:454)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.executeLargeUpdate(JDBC3PreparedStatement.java:124)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.executeUpdate(JDBC3PreparedStatement.java:105)
+	at com.nickuc.login.ηΨλιτφυξυβΠΓτγκ.b(:58)
+	at com.nickuc.login.φουρχπφλΠ.a(:118)
+	at com.nickuc.login.ρςδαψθψΣοΩΓυε.a(:69)
+	at com.nickuc.login.θΓζκΠσηΣχΩΓρζΓβ.a(:516)
+	at com.nickuc.login.θΓζκΠσηΣχΩΓρζΓβ.a(:512)
+	at com.nickuc.login.ΠισλζρσΣκγηαιολ.a(:101)
+	at com.nickuc.login.εχχξλχΠΠΠΛΣββχΣ.a(:35)
+	at com.velocitypowered.proxy.scheduler.VelocityScheduler$VelocityTask.lambda$run$0(VelocityScheduler.java:285)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[2026/03/24 13:30:56]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'culo', `unique_id` = 0b589591dabb31c7b769bb6a00ba85ac,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$nFSGl7IWtSJwaTDCZLs.LeKB3jmziD8t1LtEp0cYxpIWz7WLP8YTW', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-20 13:22:37.878, `last_seen` = 2026-03-24 13:30:56.131, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 2" (applied to [last_seen, settings] columns)
+[2026/03/24 13:31:08]: §4[nLogin] [ERROR] §cCould not update culo account's 424720795 [write fail?]
+org.sqlite.SQLiteException: [SQLITE_READONLY_DBMOVED] The database file has been moved since it was opened (attempt to write a readonly database)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.execute(DB.java:988)
+	at org.sqlite.core.DB.executeUpdate(DB.java:1054)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.lambda$executeLargeUpdate$2(JDBC3PreparedStatement.java:129)
+	at org.sqlite.jdbc3.JDBC3Statement.withConnectionTimeout(JDBC3Statement.java:454)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.executeLargeUpdate(JDBC3PreparedStatement.java:124)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.executeUpdate(JDBC3PreparedStatement.java:105)
+	at com.nickuc.login.ηΨλιτφυξυβΠΓτγκ.b(:58)
+	at com.nickuc.login.φουρχπφλΠ.a(:118)
+	at com.nickuc.login.ρςδαψθψΣοΩΓυε.a(:69)
+	at com.nickuc.login.θΓζκΠσηΣχΩΓρζΓβ.a(:516)
+	at com.nickuc.login.θΓζκΠσηΣχΩΓρζΓβ.a(:512)
+	at com.nickuc.login.θΓζκΠσηΣχΩΓρζΓβ.a(:364)
+	at com.nickuc.login.γδδΛζΨφδΠΛ.a(:55)
+	at com.nickuc.login.ςτΩΦπρηΩΓ.a(:100)
+	at com.nickuc.login.ςτΩΦπρηΩΓ.a(:114)
+	at com.nickuc.login.ξΩνεξτεθΩΓυςπΩε.a(:83)
+	at com.nickuc.login.ξξοηλξνΨ.b(:92)
+	at com.nickuc.login.ΨπξΣευΣΠγςτ.d(:118)
+	at com.nickuc.login.εχχξλχΠΠΠΛΣββχΣ.a(:35)
+	at com.velocitypowered.proxy.scheduler.VelocityScheduler$VelocityTask.lambda$run$0(VelocityScheduler.java:285)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[2026/03/24 13:31:08]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'culo', `unique_id` = 0b589591dabb31c7b769bb6a00ba85ac,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$nFSGl7IWtSJwaTDCZLs.LeKB3jmziD8t1LtEp0cYxpIWz7WLP8YTW', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-20 13:22:37.878, `last_seen` = 2026-03-24 13:31:08.178, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 2" (applied to [last_ip, last_seen, settings] columns)
+[2026/03/24 13:31:08]: [nLogin] The user culo has successfully logged in.
+[2026/03/24 13:34:25]: §4[nLogin] [ERROR] §cCould not update PolloCulo account's 643015879 [write fail?]
+org.sqlite.SQLiteException: [SQLITE_READONLY_DBMOVED] The database file has been moved since it was opened (attempt to write a readonly database)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.execute(DB.java:988)
+	at org.sqlite.core.DB.executeUpdate(DB.java:1054)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.lambda$executeLargeUpdate$2(JDBC3PreparedStatement.java:129)
+	at org.sqlite.jdbc3.JDBC3Statement.withConnectionTimeout(JDBC3Statement.java:454)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.executeLargeUpdate(JDBC3PreparedStatement.java:124)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.executeUpdate(JDBC3PreparedStatement.java:105)
+	at com.nickuc.login.ηΨλιτφυξυβΠΓτγκ.b(:58)
+	at com.nickuc.login.φουρχπφλΠ.a(:118)
+	at com.nickuc.login.ρςδαψθψΣοΩΓυε.a(:69)
+	at com.nickuc.login.θΓζκΠσηΣχΩΓρζΓβ.a(:516)
+	at com.nickuc.login.θΓζκΠσηΣχΩΓρζΓβ.a(:512)
+	at com.nickuc.login.ΠισλζρσΣκγηαιολ.a(:101)
+	at com.nickuc.login.εχχξλχΠΠΠΛΣββχΣ.a(:35)
+	at com.velocitypowered.proxy.scheduler.VelocityScheduler$VelocityTask.lambda$run$0(VelocityScheduler.java:285)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[2026/03/24 13:34:25]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'PolloCulo', `unique_id` = c33243a9d76232c892c924d8e1a9b683,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$o2JoCNCNrzmlG7cqEtEprO1bFi4.ur8VXyBH3JhWaF36Ds2ZsYBO.', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-24 13:13:53.609, `last_seen` = 2026-03-24 13:34:25.791, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 7" (applied to [last_seen, settings] columns)
+[2026/03/24 13:34:26]: §4[nLogin] [ERROR] §cCould not update culo account's 424720795 [write fail?]
+org.sqlite.SQLiteException: [SQLITE_READONLY_DBMOVED] The database file has been moved since it was opened (attempt to write a readonly database)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.execute(DB.java:988)
+	at org.sqlite.core.DB.executeUpdate(DB.java:1054)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.lambda$executeLargeUpdate$2(JDBC3PreparedStatement.java:129)
+	at org.sqlite.jdbc3.JDBC3Statement.withConnectionTimeout(JDBC3Statement.java:454)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.executeLargeUpdate(JDBC3PreparedStatement.java:124)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.executeUpdate(JDBC3PreparedStatement.java:105)
+	at com.nickuc.login.ηΨλιτφυξυβΠΓτγκ.b(:58)
+	at com.nickuc.login.φουρχπφλΠ.a(:118)
+	at com.nickuc.login.ρςδαψθψΣοΩΓυε.a(:69)
+	at com.nickuc.login.θΓζκΠσηΣχΩΓρζΓβ.a(:516)
+	at com.nickuc.login.θΓζκΠσηΣχΩΓρζΓβ.a(:512)
+	at com.nickuc.login.ΠισλζρσΣκγηαιολ.a(:101)
+	at com.nickuc.login.εχχξλχΠΠΠΛΣββχΣ.a(:35)
+	at com.velocitypowered.proxy.scheduler.VelocityScheduler$VelocityTask.lambda$run$0(VelocityScheduler.java:285)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[2026/03/24 13:34:26]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'culo', `unique_id` = 0b589591dabb31c7b769bb6a00ba85ac,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$nFSGl7IWtSJwaTDCZLs.LeKB3jmziD8t1LtEp0cYxpIWz7WLP8YTW', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-20 13:22:37.878, `last_seen` = 2026-03-24 13:34:26.751, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 2" (applied to [last_seen, settings] columns)
+[2026/03/24 13:34:29]: [nLogin] Successful plugin core shutdown (took 0.00s)
