@@ -1,0 +1,42 @@
+[2026/03/31 16:44:46]: §9          __             _       
+[2026/03/31 16:44:46]: §9  _ __   / /  ___   __ _(_)_ __  
+[2026/03/31 16:44:46]: §9 | '_ \ / /  / _ \ / _` | | '_ \ 
+[2026/03/31 16:44:46]: §9 | | | / /__| (_) | (_| | | | | |
+[2026/03/31 16:44:46]: §9 |_| |_\____/\___/ \__, |_|_| |_|
+[2026/03/31 16:44:46]: §9                  |___/            
+[2026/03/31 16:44:46]: §9 By: www.nickuc.com - V 10.4.27
+[2026/03/31 16:44:46]: §9 
+[2026/03/31 16:44:46]: §3[nLogin] [DEBUG] All settings were loaded in 106 ms.
+[2026/03/31 16:44:46]: §3[nLogin] [DEBUG] Loading the messages_en.yml message file...
+[2026/03/31 16:44:46]: §3[nLogin] [DEBUG] All plugin messages were loaded in 39 ms (languageByClient=false).
+[2026/03/31 16:44:46]: §3[nLogin] [DEBUG] All proxy settings were loaded in 7 ms.
+[2026/03/31 16:44:46]: §3[nLogin] [DEBUG] Loading database...
+[2026/03/31 16:44:46]: §3[nLogin] [DEBUG] Starting logger filter...
+[2026/03/31 16:44:51]: 
+[2026/03/31 16:44:51]:  §bThank you so much for choosing nLogin! §4<3
+[2026/03/31 16:44:51]: 
+[2026/03/31 16:44:51]:  §4For your safety, please read the message below:
+[2026/03/31 16:44:51]:   §cNever download nLogin from unknown sources.
+[2026/03/31 16:44:51]:   §cA modified version may contain malicious software.
+[2026/03/31 16:44:51]: 
+[2026/03/31 16:44:51]:  §3Trusted sources:
+[2026/03/31 16:44:51]:   §bwww.nickuc.com
+[2026/03/31 16:44:51]:   §bwww.github.com/nickuc
+[2026/03/31 16:44:51]:   §bOpeNLogin installer (from Spigot or GitHub)
+[2026/03/31 16:44:51]: 
+[2026/03/31 16:44:51]:  §3Official support channels:
+[2026/03/31 16:44:51]:   §bDiscord group: §fwww.nickuc.com/discord
+[2026/03/31 16:44:51]:   §bDocumentation: §fdocs.nickuc.com/nlogin/
+[2026/03/31 16:44:51]:   §bEmail: §fsupport@nickuc.com
+[2026/03/31 16:44:51]:   §bYouTube: §fyoutube.com/nickuc
+[2026/03/31 16:44:51]: 
+[2026/03/31 16:44:51]:  §eTo remove this warning, log in with "nlogin.admin" permission on the server
+[2026/03/31 16:44:51]:  §eand click the "Setup plugin" button to configure your plugin.
+[2026/03/31 16:44:51]: 
+[2026/03/31 16:49:29]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'raton', `unique_id` = a9605132b09a3f92929862339d1e8f40,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$GqTvB3sFOIGPlCdj3.u3NO/9kuKf.Bah3UIeZvQ2rTHiaBuYwgtR6', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-17 21:37:54.827, `last_seen` = 2026-03-31 16:49:29.232, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_ip, last_seen, settings] columns)
+[2026/03/31 16:49:29]: [nLogin] The user raton has successfully logged in.
+[2026/03/31 16:54:02]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'raton', `unique_id` = a9605132b09a3f92929862339d1e8f40,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$GqTvB3sFOIGPlCdj3.u3NO/9kuKf.Bah3UIeZvQ2rTHiaBuYwgtR6', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-17 21:37:54.827, `last_seen` = 2026-03-31 16:54:01.994, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_seen, settings] columns)
+[2026/03/31 16:54:31]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'raton', `unique_id` = a9605132b09a3f92929862339d1e8f40,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$GqTvB3sFOIGPlCdj3.u3NO/9kuKf.Bah3UIeZvQ2rTHiaBuYwgtR6', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-17 21:37:54.827, `last_seen` = 2026-03-31 16:54:31.288, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_ip, last_seen, settings] columns)
+[2026/03/31 16:54:31]: [nLogin] The user raton has successfully logged in.
+[2026/03/31 17:05:06]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'raton', `unique_id` = a9605132b09a3f92929862339d1e8f40,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$GqTvB3sFOIGPlCdj3.u3NO/9kuKf.Bah3UIeZvQ2rTHiaBuYwgtR6', `last_ip` = '127.0.0.1', `creation_date` = 2026-03-17 21:37:54.827, `last_seen` = 2026-03-31 17:05:06.872, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_seen, settings] columns)
+[2026/03/31 17:05:25]: [nLogin] Successful plugin core shutdown (took 0.00s)

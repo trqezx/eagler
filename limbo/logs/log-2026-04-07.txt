@@ -1,0 +1,32 @@
+09:13:33.419 INFO  Limbo -- Starting server...
+09:13:33.990 INFO  Limbo -- Server started on localhost/127.0.0.1:65535
+09:14:19.954 INFO  Limbo -- Player Pendejo connected (/127.0.0.1:59814) [V1_8]
+09:15:03.990 INFO  Limbo -- Player Pendejo disconnected
+09:16:10.869 INFO  Limbo -- Player Max_Verstappen connected (/127.0.0.1:42792) [V1_8]
+09:16:17.018 INFO  Limbo -- Player Max_Verstappen disconnected
+09:16:29.105 INFO  Limbo -- Player PolloCulo connected (/127.0.0.1:49616) [V1_8]
+09:16:33.397 INFO  Limbo -- Player raton connected (/127.0.0.1:35252) [V1_8]
+09:16:38.971 INFO  Limbo -- Player PolloCulo disconnected
+09:16:57.018 INFO  Limbo -- Player raton disconnected
+09:19:12.222 INFO  Limbo -- Player 67_ connected (/127.0.0.1:47634) [V1_8]
+09:19:21.516 INFO  Limbo -- Player 67_ disconnected
+11:41:57.727 INFO  Limbo -- Player Pendejo connected (/127.0.0.1:59320) [V1_8]
+11:42:06.726 INFO  Limbo -- Player Pendejo disconnected
+11:45:30.412 INFO  Limbo -- Player Max_Verstappen connected (/127.0.0.1:60636) [V1_8]
+11:45:37.563 INFO  Limbo -- Player Max_Verstappen disconnected
+11:52:08.194 INFO  Limbo -- Player Pendejo connected (/127.0.0.1:45598) [V1_8]
+11:52:13.314 INFO  Limbo -- Player Pendejo disconnected
+12:05:40.036 INFO  Limbo -- Player PolloCulo connected (/127.0.0.1:37516) [V1_8]
+12:05:45.965 INFO  Limbo -- Player PolloCulo disconnected
+12:30:25.940 INFO  Limbo -- Player Pendejo connected (/127.0.0.1:51574) [V1_8]
+12:30:29.812 INFO  Limbo -- Player Pendejo disconnected
+12:31:08.750 INFO  Limbo -- Player Max_Verstappen connected (/127.0.0.1:40682) [V1_8]
+12:31:23.469 INFO  Limbo -- Player Max_Verstappen disconnected
+12:37:04.148 INFO  Limbo -- Player Pendejo connected (/127.0.0.1:50550) [V1_8]
+12:37:08.363 INFO  Limbo -- Player Pendejo disconnected
+15:18:27.045 INFO  Limbo -- Player Epstein connected (/127.0.0.1:33096) [V1_8]
+15:18:59.514 INFO  Limbo -- Player Epstein disconnected
+15:39:03.269 INFO  Limbo -- Player Epstein connected (/127.0.0.1:33526) [V1_8]
+15:39:11.112 INFO  Limbo -- Player Epstein disconnected
+16:15:15.840 INFO  Limbo -- Stopping server...
+16:15:15.841 INFO  Limbo -- Server stopped, Goodbye!

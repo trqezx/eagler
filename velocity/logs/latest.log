@@ -1,57 +1,159 @@
-[21:08:22] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.3.0-SNAPSHOT (git-e60e2063-b399)...
-[21:08:23] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations...
-[21:08:23] [main/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use epoll channels, libdeflate (Linux x86_64) compression, OpenSSL 3.0.x (Linux x86_64) ciphers
-[21:08:23] [main/WARN] [com.velocitypowered.proxy.config.VelocityConfiguration]: The proxy is running in offline mode! This is a security risk and you will NOT receive any support!
-[21:08:23] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins...
-[21:08:23] [main/INFO] [eaglerxserver]: Loading EaglercraftXServer 1.0.8...
-[21:08:23] [main/INFO] [eaglerxserver]: (Platform: Velocity)
-[21:08:23] [main/INFO] [eaglerxserver]: Server Name: "Joputa"
-[21:08:23] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin eaglerxserver 1.0.8 by lax1dude
-[21:08:23] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin nlogin 10.4.27 by NickUC
-[21:08:23] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 2 plugins
-[21:08:23] [Velocity Async Event Executor - #0/WARN] [com.velocitypowered.proxy.network.ConnectionManager]: The server channel initializer has been replaced by java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-[21:08:23] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Enabling EaglercraftXServer 1.0.8...
-[21:08:23] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Connecting to skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
-[21:08:24] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Connected to skin cache database successfully!
-[21:08:24] [EaglercraftXServer - Task Executor #0/INFO] [eaglerxserver]: Reloaded certificate: /home/rxqtzx-byte/Mserver/velocity/plugins/eaglerxserver/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
-[21:08:24] [EaglercraftXServer - Task Executor #0/WARN] [eaglerxserver]: Update certificate was loaded: $dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
-[21:08:24] [Netty epoll Worker #0/INFO] [eaglerxserver]: You are running the latest version of EaglerXServer
-[21:08:25] [Velocity Async Event Executor - #0/INFO] [nlogin]: Successful plugin core start (took 0.61s)
-[21:08:25] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:           __             _       
-[21:08:25] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   _ __   / /  ___   __ _(_)_ __  
-[21:08:25] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  | '_ \ / /  / _ \ / _` | | '_ \ 
-[21:08:25] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  | | | / /__| (_) | (_| | | | | |
-[21:08:25] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  |_| |_\____/\___/ \__, |_|_| |_|
-[21:08:25] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:                   |___/            
-[21:08:25] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  By: www.nickuc.com - V 10.4.27
-[21:08:25] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  
-[21:08:25] [Netty epoll Boss #0/INFO] [eaglerxserver]: Listener "listener0" injected into channel [id: 0x93136911, L:/[0:0:0:0:0:0:0:0%0]:25577] successfully (Velocity method)
-[21:08:25] [Netty epoll Boss #0/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Listening on /[0:0:0:0:0:0:0:0%0]:25577
-[21:08:25] [main/INFO] [com.velocitypowered.proxy.Velocity]: Done (2.96s)!
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Thank you so much for choosing nLogin! <3
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  For your safety, please read the message below:
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Never download nLogin from unknown sources.
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   A modified version may contain malicious software.
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Trusted sources:
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   www.nickuc.com
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   www.github.com/nickuc
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   OpeNLogin installer (from Spigot or GitHub)
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Official support channels:
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Discord group: www.nickuc.com/discord
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Documentation: docs.nickuc.com/nlogin/
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Email: support@nickuc.com
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   YouTube: youtube.com/nickuc
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  To remove this warning, log in with "nlogin.admin" permission on the server
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  and click the "Setup plugin" button to configure your plugin.
-[21:08:30] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[21:10:11] [Thread-2/INFO] [com.velocitypowered.proxy.VelocityServer]: Shutting down the proxy...
-[21:10:11] [Thread-2/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Closing endpoint /0.0.0.0:25577
-[21:10:11] [Velocity Async Event Executor - #4/INFO] [eaglerxserver]: Disabling EaglercraftXServer 1.0.8...
-[21:10:11] [Velocity Async Event Executor - #4/INFO] [eaglerxserver]: Disconnecting from skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
-[21:10:11] [Velocity Async Event Executor - #4/INFO] [eaglerxserver]: Disconnected from skin cache database successfully!
-[21:10:11] [Velocity Async Event Executor - #4/INFO] [nlogin]: Successful plugin core shutdown (took 0.00s)
+[09:13:34] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.3.0-SNAPSHOT (git-e60e2063-b399)...
+[09:13:34] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations...
+[09:13:34] [main/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use epoll channels, libdeflate (Linux x86_64) compression, OpenSSL 3.0.x (Linux x86_64) ciphers
+[09:13:34] [main/WARN] [com.velocitypowered.proxy.config.VelocityConfiguration]: The proxy is running in offline mode! This is a security risk and you will NOT receive any support!
+[09:13:34] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins...
+[09:13:35] [main/INFO] [eaglerxserver]: Loading EaglercraftXServer 1.0.8...
+[09:13:35] [main/INFO] [eaglerxserver]: (Platform: Velocity)
+[09:13:35] [main/INFO] [eaglerxserver]: Server Name: "Joputa"
+[09:13:35] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin eaglerxserver 1.0.8 by lax1dude
+[09:13:35] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin nlogin 10.4.27 by NickUC
+[09:13:35] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 2 plugins
+[09:13:35] [Velocity Async Event Executor - #0/WARN] [com.velocitypowered.proxy.network.ConnectionManager]: The server channel initializer has been replaced by java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[09:13:35] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Enabling EaglercraftXServer 1.0.8...
+[09:13:35] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Connecting to skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
+[09:13:35] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Connected to skin cache database successfully!
+[09:13:35] [EaglercraftXServer - Task Executor #0/INFO] [eaglerxserver]: Reloaded certificate: /home/rxqtzx-byte/Mserver/velocity/plugins/eaglerxserver/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+[09:13:35] [EaglercraftXServer - Task Executor #0/WARN] [eaglerxserver]: Update certificate was loaded: $dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+[09:13:36] [Netty epoll Worker #0/INFO] [eaglerxserver]: You are running the latest version of EaglerXServer
+[09:13:36] [Velocity Async Event Executor - #0/INFO] [nlogin]: Successful plugin core start (took 0.76s)
+[09:13:36] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:           __             _       
+[09:13:36] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   _ __   / /  ___   __ _(_)_ __  
+[09:13:36] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  | '_ \ / /  / _ \ / _` | | '_ \ 
+[09:13:36] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  | | | / /__| (_) | (_| | | | | |
+[09:13:36] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  |_| |_\____/\___/ \__, |_|_| |_|
+[09:13:36] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:                   |___/            
+[09:13:36] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  By: www.nickuc.com - V 10.4.27
+[09:13:36] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  
+[09:13:37] [main/INFO] [com.velocitypowered.proxy.Velocity]: Done (3.55s)!
+[09:13:37] [Netty epoll Boss #0/INFO] [eaglerxserver]: Listener "listener0" injected into channel [id: 0xe300d869, L:/[0:0:0:0:0:0:0:0%0]:25577] successfully (Velocity method)
+[09:13:37] [Netty epoll Boss #0/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Listening on /[0:0:0:0:0:0:0:0%0]:25577
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Thank you so much for choosing nLogin! <3
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  For your safety, please read the message below:
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Never download nLogin from unknown sources.
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   A modified version may contain malicious software.
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Trusted sources:
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   www.nickuc.com
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   www.github.com/nickuc
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   OpeNLogin installer (from Spigot or GitHub)
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Official support channels:
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Discord group: www.nickuc.com/discord
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Documentation: docs.nickuc.com/nlogin/
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Email: support@nickuc.com
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   YouTube: youtube.com/nickuc
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  To remove this warning, log in with "nlogin.admin" permission on the server
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  and click the "Setup plugin" button to configure your plugin.
+[09:13:42] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[09:14:19] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Pendejo (/127.0.0.1:47498) has connected
+[09:14:19] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> lobby has connected
+[09:15:03] [nLogin - Task Executor #0/INFO] [nlogin]: The user Pendejo has successfully logged in.
+[09:15:03] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> survival has connected
+[09:15:03] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> lobby has disconnected
+[09:16:10] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Max_Verstappen (/127.0.0.1:46120) has connected
+[09:16:10] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> lobby has connected
+[09:16:16] [nLogin - Task Executor #3/INFO] [nlogin]: The user Max_Verstappen has successfully logged in.
+[09:16:16] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> survival has connected
+[09:16:17] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> lobby has disconnected
+[09:16:28] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] PolloCulo (/127.0.0.1:58540) has connected
+[09:16:29] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> lobby has connected
+[09:16:33] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] raton (/127.0.0.1:58678) has connected
+[09:16:33] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] raton -> lobby has connected
+[09:16:38] [nLogin - Task Executor #0/INFO] [nlogin]: The user PolloCulo has successfully logged in.
+[09:16:38] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> survival has connected
+[09:16:38] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> lobby has disconnected
+[09:16:56] [nLogin - Task Executor #0/INFO] [nlogin]: The user raton has successfully logged in.
+[09:16:56] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] raton -> survival has connected
+[09:16:57] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] raton -> lobby has disconnected
+[09:19:12] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] 67_ (/127.0.0.1:50464) has connected
+[09:19:12] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] 67_ -> lobby has connected
+[09:19:21] [nLogin - Task Executor #3/INFO] [nlogin]: The user 67_ has successfully logged in.
+[09:19:21] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] 67_ -> survival has connected
+[09:19:21] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] 67_ -> lobby has disconnected
+[09:20:40] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Max_Verstappen (/127.0.0.1:46120) has disconnected
+[09:20:40] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> survival has disconnected
+[09:25:52] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] PolloCulo (/127.0.0.1:58540) has disconnected
+[09:25:52] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> survival has disconnected
+[09:26:52] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Pendejo (/127.0.0.1:47498) has disconnected
+[09:26:52] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> survival has disconnected
+[09:26:55] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] 67_ (/127.0.0.1:50464) has disconnected
+[09:26:55] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] 67_ -> survival has disconnected
+[09:26:57] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] raton (/127.0.0.1:58678) has disconnected
+[09:26:57] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] raton -> survival has disconnected
+[11:41:57] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Pendejo (/127.0.0.1:52364) has connected
+[11:41:57] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> lobby has connected
+[11:42:06] [nLogin - Task Executor #36/INFO] [nlogin]: The user Pendejo has successfully logged in.
+[11:42:06] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> survival has connected
+[11:42:06] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> lobby has disconnected
+[11:45:30] [Netty epoll Worker #13/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Max_Verstappen (/127.0.0.1:42110) has connected
+[11:45:30] [Netty epoll Worker #13/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> lobby has connected
+[11:45:37] [nLogin - Task Executor #36/INFO] [nlogin]: The user Max_Verstappen has successfully logged in.
+[11:45:37] [Netty epoll Worker #13/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> survival has connected
+[11:45:37] [Netty epoll Worker #13/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> lobby has disconnected
+[11:46:11] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Pendejo (/127.0.0.1:52364) has disconnected
+[11:46:11] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> survival has disconnected
+[11:52:07] [Netty epoll Worker #17/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Pendejo (/127.0.0.1:42070) has connected
+[11:52:08] [Netty epoll Worker #17/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> lobby has connected
+[11:52:12] [nLogin - Task Executor #36/INFO] [nlogin]: The user Pendejo has successfully logged in.
+[11:52:13] [Netty epoll Worker #17/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> survival has connected
+[11:52:13] [Netty epoll Worker #17/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> lobby has disconnected
+[12:05:39] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] PolloCulo (/127.0.0.1:60974) has connected
+[12:05:40] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> lobby has connected
+[12:05:45] [nLogin - Task Executor #45/INFO] [nlogin]: The user PolloCulo has successfully logged in.
+[12:05:45] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> survival has connected
+[12:05:45] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> lobby has disconnected
+[12:13:22] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] PolloCulo (/127.0.0.1:60974) has disconnected
+[12:13:22] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> survival has disconnected
+[12:17:57] [Netty epoll Worker #13/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Max_Verstappen (/127.0.0.1:42110) has disconnected
+[12:17:57] [Netty epoll Worker #13/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> survival has disconnected
+[12:17:59] [Netty epoll Worker #17/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Pendejo (/127.0.0.1:42070) has disconnected
+[12:17:59] [Netty epoll Worker #17/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> survival has disconnected
+[12:30:25] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Pendejo (/127.0.0.1:34626) has connected
+[12:30:25] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> lobby has connected
+[12:30:29] [nLogin - Task Executor #52/INFO] [nlogin]: The user Pendejo has successfully logged in.
+[12:30:29] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> survival has connected
+[12:30:29] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> lobby has disconnected
+[12:31:08] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Max_Verstappen (/127.0.0.1:58592) has connected
+[12:31:08] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> lobby has connected
+[12:31:22] [nLogin - Task Executor #52/INFO] [nlogin]: The user Max_Verstappen has successfully logged in.
+[12:31:23] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> survival has connected
+[12:31:23] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> lobby has disconnected
+[12:36:34] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Pendejo (/127.0.0.1:34626) has disconnected
+[12:36:34] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> survival has disconnected
+[12:37:04] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Pendejo (/127.0.0.1:57212) has connected
+[12:37:04] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> lobby has connected
+[12:37:07] [nLogin - Task Executor #56/INFO] [nlogin]: The user Pendejo has successfully logged in.
+[12:37:08] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> survival has connected
+[12:37:08] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> lobby has disconnected
+[12:39:29] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Max_Verstappen (/127.0.0.1:58592) has disconnected: An internal error occurred in your connection.
+[12:39:29] [Netty epoll Worker #15/ERROR] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Max_Verstappen (/127.0.0.1:58592): read timed out
+[12:39:29] [Netty epoll Worker #15/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Max_Verstappen -> survival has disconnected
+[12:39:29] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Pendejo (/127.0.0.1:57212) has disconnected: An internal error occurred in your connection.
+[12:39:29] [Netty epoll Worker #19/ERROR] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Pendejo (/127.0.0.1:57212): read timed out
+[12:39:29] [Netty epoll Worker #19/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Pendejo -> survival has disconnected
+[12:49:42] [nLogin - Task Executor #59/ERROR] [nlogin]: Could not connect to the api - internet unavailable or HTTPS port closed (this likely is a hosting error!)
+[15:18:26] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Epstein (/127.0.0.1:41982) has connected
+[15:18:27] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> lobby has connected
+[15:18:50] [nLogin - Task Executor #106/INFO] [nlogin]: Connection re-established with remote server
+[15:18:59] [nLogin - Task Executor #106/INFO] [nlogin]: The user Epstein has successfully logged in.
+[15:18:59] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> survival has connected
+[15:18:59] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> lobby has disconnected
+[15:22:15] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Epstein (/127.0.0.1:41982) has disconnected
+[15:22:15] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> survival has disconnected
+[15:39:03] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Epstein (/127.0.0.1:44032) has connected
+[15:39:03] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> lobby has connected
+[15:39:10] [nLogin - Task Executor #110/INFO] [nlogin]: The user Epstein has successfully logged in.
+[15:39:11] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> survival has connected
+[15:39:11] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> lobby has disconnected
+[15:55:14] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Epstein (/127.0.0.1:44032) has disconnected
+[15:55:14] [Netty epoll Worker #9/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> survival has disconnected
+[16:15:18] [Thread-2/INFO] [com.velocitypowered.proxy.VelocityServer]: Shutting down the proxy...
+[16:15:18] [Thread-2/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Closing endpoint /0.0.0.0:25577
+[16:15:18] [Velocity Async Event Executor - #4/INFO] [eaglerxserver]: Disabling EaglercraftXServer 1.0.8...
+[16:15:18] [Velocity Async Event Executor - #4/INFO] [eaglerxserver]: Disconnecting from skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
+[16:15:18] [Velocity Async Event Executor - #4/INFO] [eaglerxserver]: Disconnected from skin cache database successfully!
+[16:15:18] [Velocity Async Event Executor - #4/INFO] [nlogin]: Successful plugin core shutdown (took 0.00s)
