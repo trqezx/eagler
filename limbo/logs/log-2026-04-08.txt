@@ -1,0 +1,40 @@
+13:36:41.583 INFO  Limbo -- Starting server...
+13:36:42.708 INFO  Limbo -- Server started on localhost/127.0.0.1:65535
+13:58:06.848 INFO  Limbo -- Player Pendejo connected (/127.0.0.1:46004) [V1_8]
+13:58:51.044 INFO  Limbo -- Player Pendejo disconnected
+14:00:41.975 INFO  Limbo -- Player Pendejo connected (/127.0.0.1:43044) [V1_8]
+14:00:47.003 INFO  Limbo -- Player Pendejo disconnected
+14:04:14.672 INFO  Limbo -- Player Pendejo connected (/127.0.0.1:39866) [V1_8]
+14:04:22.828 INFO  Limbo -- Player Pendejo disconnected
+14:07:04.131 INFO  Limbo -- Player 67_ connected (/127.0.0.1:43538) [V1_8]
+14:07:13.631 INFO  Limbo -- Player 67_ disconnected
+14:10:46.049 INFO  Limbo -- Player raton connected (/127.0.0.1:46844) [V1_8]
+14:10:54.329 INFO  Limbo -- Player raton disconnected
+14:13:55.777 INFO  Limbo -- Player 67_ connected (/127.0.0.1:34108) [V1_8]
+14:14:06.478 INFO  Limbo -- Player 67_ disconnected
+14:14:09.334 INFO  Limbo -- Player Max_Verstappen connected (/127.0.0.1:36688) [V1_8]
+14:14:16.832 INFO  Limbo -- Player Max_Verstappen disconnected
+14:26:50.600 INFO  Limbo -- Player PolloCulo connected (/127.0.0.1:40636) [V1_8]
+14:26:56.783 INFO  Limbo -- Player PolloCulo disconnected
+14:41:05.624 INFO  Limbo -- Player raton connected (/127.0.0.1:38432) [V1_8]
+14:41:13.926 INFO  Limbo -- Player raton disconnected
+15:31:32.040 INFO  Limbo -- Player raton connected (/127.0.0.1:48104) [V1_8]
+15:31:39.527 INFO  Limbo -- Player raton disconnected
+16:46:35.101 INFO  Limbo -- Player Max_Verstappen connected (/127.0.0.1:41138) [V1_8]
+16:46:41.176 INFO  Limbo -- Player Max_Verstappen disconnected
+16:47:00.904 INFO  Limbo -- Player Pendejo connected (/127.0.0.1:58280) [V1_8]
+16:47:05.389 INFO  Limbo -- Player PolloCulo connected (/127.0.0.1:58292) [V1_8]
+16:47:10.678 INFO  Limbo -- Player PolloCulo disconnected
+16:47:16.328 INFO  Limbo -- Player Pendejo disconnected
+17:22:23.305 INFO  Limbo -- Player Pendejo connected (/127.0.0.1:37366) [V1_8]
+17:22:27.127 INFO  Limbo -- Player Pendejo disconnected
+18:57:07.362 INFO  Limbo -- Starting server...
+18:57:08.482 INFO  Limbo -- Server started on localhost/127.0.0.1:65535
+19:31:41.645 INFO  Limbo -- Player Epstein connected (/127.0.0.1:34040) [V1_8]
+19:32:16.129 INFO  Limbo -- Player Epstein disconnected
+20:12:36.303 INFO  Limbo -- Player Epstein connected (/127.0.0.1:60866) [V1_8]
+20:12:45.808 INFO  Limbo -- Player Epstein disconnected
+20:13:30.851 INFO  Limbo -- Player Epstein connected (/127.0.0.1:56840) [V1_8]
+20:13:39.251 INFO  Limbo -- Player Epstein disconnected
+21:03:19.447 INFO  Limbo -- Stopping server...
+21:03:19.448 INFO  Limbo -- Server stopped, Goodbye!
