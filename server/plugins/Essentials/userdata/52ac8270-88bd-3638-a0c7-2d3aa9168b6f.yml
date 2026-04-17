@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1776372701427
+  login: 1776372530963
+money: '0'
+last-account-name: Epstein
+logoutlocation:
+  world: 1c7af4b3-2493-4a83-95f8-b6cf6a784c5f
+  world-name: world
+  x: 583.5902946354922
+  y: 54.0
+  z: -496.7188333294711
+  yaw: 356.25018310546875
+  pitch: 12.300010681152344

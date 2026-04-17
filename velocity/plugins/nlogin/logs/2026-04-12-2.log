@@ -1,0 +1,36 @@
+[2026/04/12 03:09:08]: §9          __             _       
+[2026/04/12 03:09:08]: §9  _ __   / /  ___   __ _(_)_ __  
+[2026/04/12 03:09:08]: §9 | '_ \ / /  / _ \ / _` | | '_ \ 
+[2026/04/12 03:09:08]: §9 | | | / /__| (_) | (_| | | | | |
+[2026/04/12 03:09:08]: §9 |_| |_\____/\___/ \__, |_|_| |_|
+[2026/04/12 03:09:08]: §9                  |___/            
+[2026/04/12 03:09:08]: §9 By: www.nickuc.com - V 10.4.27
+[2026/04/12 03:09:08]: §9 
+[2026/04/12 03:09:08]: §3[nLogin] [DEBUG] All settings were loaded in 93 ms.
+[2026/04/12 03:09:08]: §3[nLogin] [DEBUG] Loading the messages_en.yml message file...
+[2026/04/12 03:09:08]: §3[nLogin] [DEBUG] All plugin messages were loaded in 73 ms (languageByClient=false).
+[2026/04/12 03:09:08]: §3[nLogin] [DEBUG] All proxy settings were loaded in 9 ms.
+[2026/04/12 03:09:08]: §3[nLogin] [DEBUG] Loading database...
+[2026/04/12 03:09:08]: §3[nLogin] [DEBUG] Starting logger filter...
+[2026/04/12 03:09:13]: 
+[2026/04/12 03:09:13]:  §bThank you so much for choosing nLogin! §4<3
+[2026/04/12 03:09:13]: 
+[2026/04/12 03:09:13]:  §4For your safety, please read the message below:
+[2026/04/12 03:09:13]:   §cNever download nLogin from unknown sources.
+[2026/04/12 03:09:13]:   §cA modified version may contain malicious software.
+[2026/04/12 03:09:13]: 
+[2026/04/12 03:09:13]:  §3Trusted sources:
+[2026/04/12 03:09:13]:   §bwww.nickuc.com
+[2026/04/12 03:09:13]:   §bwww.github.com/nickuc
+[2026/04/12 03:09:13]:   §bOpeNLogin installer (from Spigot or GitHub)
+[2026/04/12 03:09:13]: 
+[2026/04/12 03:09:13]:  §3Official support channels:
+[2026/04/12 03:09:13]:   §bDiscord group: §fwww.nickuc.com/discord
+[2026/04/12 03:09:13]:   §bDocumentation: §fdocs.nickuc.com/nlogin/
+[2026/04/12 03:09:13]:   §bEmail: §fsupport@nickuc.com
+[2026/04/12 03:09:13]:   §bYouTube: §fyoutube.com/nickuc
+[2026/04/12 03:09:13]: 
+[2026/04/12 03:09:13]:  §eTo remove this warning, log in with "nlogin.admin" permission on the server
+[2026/04/12 03:09:13]:  §eand click the "Setup plugin" button to configure your plugin.
+[2026/04/12 03:09:13]: 
+[2026/04/12 03:12:30]: [nLogin] Successful plugin core shutdown (took 0.00s)

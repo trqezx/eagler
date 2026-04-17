@@ -8,3 +8,106 @@
 [2026-04-08 21:03:28] Servers stopped.
 [2026-04-08 21:03:29] Backup saved to /workspaces/eagler/backup/world_20260408_210328.zip
 [2026-04-08 21:03:29] Initiating system shutdown.
+[2026-04-09 16:04:32] Servers stopped.
+[2026-04-09 16:04:33] Backup saved to /home/rxqtzx-byte/Mserver/backup/world_20260409_160432.zip
+[2026-04-09 16:04:33] Initiating system shutdown.
+[2026-04-09 23:50:24] Stopped via 'stop' command. No shutdown.
+[2026-04-09 23:55:33] Stopped via 'stop' command. No shutdown.
+[2026-04-10 00:02:45] Stopped via 'stop' command. No backup, no shutdown.
+[2026-04-10 16:05:00] Timer elapsed. Stopping container.
+[2026-04-10 16:05:00] Stopping container.
+[2026-04-10 21:44:53] Manual stop requested — starting shutdown sequence.
+[2026-04-10 21:44:55] Killing tmux sessions.
+[2026-04-10 21:44:55]   Killed tmux session: limbo
+[2026-04-10 21:44:55]   Killed tmux session: server
+[2026-04-10 21:44:55]   Killed tmux session: velocity
+[2026-04-10 21:44:58] Skipped backup.
+[2026-04-10 21:45:03] Shutdown cancelled by user at final step.
+[2026-04-10 21:53:20] Manual stop - running shutdown sequence.
+[2026-04-10 21:53:20] Killing tmux sessions.
+[2026-04-10 21:53:20]   Killed tmux session: limbo
+[2026-04-10 21:53:20]   Killed tmux session: server
+[2026-04-10 21:53:20]   Killed tmux session: velocity
+[2026-04-10 21:53:20] Backup start: /home/rxqtzx-byte/Mserver/server/world -> /home/rxqtzx-byte/Mserver/backups/world_20260410_215320.tar.gz
+[2026-04-10 21:53:20] Backup FAILED: /home/rxqtzx-byte/Mserver/backups/world_20260410_215320.tar.gz
+[2026-04-10 21:53:20] Backup start: /home/rxqtzx-byte/Mserver/server/world_nether -> /home/rxqtzx-byte/Mserver/backups/world_nether_20260410_215320.tar.gz
+[2026-04-10 21:53:21] Backup OK (1.4M): /home/rxqtzx-byte/Mserver/backups/world_nether_20260410_215320.tar.gz
+[2026-04-10 21:53:21] Backup start: /home/rxqtzx-byte/Mserver/server/world_the_end -> /home/rxqtzx-byte/Mserver/backups/world_the_end_20260410_215320.tar.gz
+[2026-04-10 21:53:21] Backup OK (164K): /home/rxqtzx-byte/Mserver/backups/world_the_end_20260410_215320.tar.gz
+[2026-04-10 21:53:21] Continuing shutdown despite backup failure (pre-confirmed).
+[2026-04-10 21:53:21] Starting process kill sequence.
+[2026-04-10 21:53:21] Phase 1: SIGTERM sweep
+[2026-04-10 21:53:21]   TERM -> 10 (code)
+[2026-04-10 23:40:06] Stopped via 'stop' command. No shutdown.
+[2026-04-12 03:02:06] Stopped via 'stop' command. No shutdown.
+[2026-04-12 03:12:33] Stopped via 'stop' command. No shutdown.
+[2026-04-12 03:14:44] Stopped via 'stop' command. No shutdown.
+[2026-04-12 03:24:29] Stopped via 'stop' command. No shutdown.
+[2026-04-12 04:23:14] playit started.
+[2026-04-12 04:33:57] playit stopped manually.
+[2026-04-12 04:34:34] Stopped via 'stop' command. No shutdown.
+[2026-04-12 04:35:00] playit started.
+[2026-04-12 05:16:14] stop_all reported errors — sync/backup/shutdown aborted.
+[2026-04-12 17:27:06] playit started.
+[2026-04-12 18:34:31] Player sync complete (h5a_ti -> other).
+[2026-04-12 18:34:31] Stopped via 'stop' command. No shutdown.
+[2026-04-12 19:07:10] playit started.
+[2026-04-13 02:57:50] Servers stopped.
+[2026-04-13 02:57:50] Player sync complete (h5a_ti -> other).
+[2026-04-13 02:57:50] Backup failed (exit 127).
+[2026-04-13 02:57:50] Killing tunnel processes.
+[2026-04-13 21:09:41] Servers stopped.
+[2026-04-13 21:09:41] Player sync complete (raton -> other).
+[2026-04-13 21:09:42] Backup saved to /home/rxqtzx-byte/Mserver/backup/world_20260413_210941.zip
+[2026-04-13 21:09:42] Killing tunnel processes.
+[2026-04-14 13:53:05] Player sync complete (raton -> other).
+[2026-04-14 13:53:05] Stopped via 'stop' command. No shutdown.
+[2026-04-14 23:46:59] Servers stopped.
+[2026-04-14 23:47:00] Backup saved to /home/rxqtzx-byte/Mserver/backup/world_20260414_234659.zip
+[2026-04-14 23:47:00] Killing tunnel processes.
+[2026-04-14 23:54:32] playit started.
+[2026-04-15 04:21:22] Player sync complete (h5a_ti -> other).
+[2026-04-15 04:21:23] Backup saved to /home/rxqtzx-byte/Mserver/backup/world_20260415_042122.zip
+[2026-04-15 04:21:23] Stopped via 'stop' command. No shutdown.
+[2026-04-15 13:33:49] Player sync complete (raton -> other).
+[2026-04-15 13:33:51] Backup saved to /home/rxqtzx-byte/Mserver/backup/world_20260415_133349.zip
+[2026-04-15 13:33:51] Stopped via 'stop' command. No shutdown.
+[2026-04-15 16:01:25] Player sync complete (h5a_ti -> other).
+[2026-04-15 16:01:25] Stopped via 'stop' command. No shutdown.
+[2026-04-15 19:14:01] Player sync complete (raton -> other).
+[2026-04-15 19:14:01] Stopped via 'stop' command. No shutdown.
+[2026-04-15 19:32:36] Stopped via 'stop' command. No shutdown.
+[2026-04-15 21:02:33] Servers stopped.
+[2026-04-15 21:02:33] Player sync complete (h5a_ti -> other).
+[2026-04-15 21:02:34] Backup saved to /home/rxqtzx-byte/Mserver/backup/world_20260415_210233.zip
+[2026-04-15 21:02:34] Killing tunnel processes.
+[2026-04-15 21:33:48] playit started.
+[2026-04-15 21:37:44] playit stopped manually.
+[2026-04-15 22:37:40] Player sync complete (raton -> other).
+[2026-04-15 22:37:40] Stopped via 'stop' command. No shutdown.
+[2026-04-15 22:51:03] playit started.
+[2026-04-15 23:34:40] Player sync complete (h5a_ti -> other).
+[2026-04-15 23:34:40] Stopped via 'stop' command. No shutdown.
+[2026-04-15 23:34:58] playit started.
+[2026-04-15 23:37:23] Player sync complete (h5a_ti -> other).
+[2026-04-15 23:37:23] Stopped via 'stop' command. No shutdown.
+[2026-04-15 23:37:57] playit started.
+[2026-04-16 00:19:49] Player sync complete (h5a_ti -> other).
+[2026-04-16 00:19:49] Stopped via 'stop' command. No shutdown.
+[2026-04-16 00:56:46] playit started.
+[2026-04-16 02:27:52] Player sync complete (h5a_ti -> other).
+[2026-04-16 02:27:54] Backup saved to /home/rxqtzx-byte/Mserver/backup/world_20260416_022752.zip
+[2026-04-16 02:27:54] Stopped via 'stop' command. No shutdown.
+[2026-04-16 13:33:33] Stopped via 'stop' command. No shutdown.
+[2026-04-16 13:38:44] Stopped via 'stop' command. No shutdown.
+[2026-04-16 21:39:16] Servers stopped.
+[2026-04-16 21:39:16] Player sync complete (raton -> other).
+[2026-04-16 21:39:18] Backup saved to /home/rxqtzx-byte/Mserver/backup/world_20260416_213916.zip
+[2026-04-16 21:39:18] Killing tunnel processes.
+[2026-04-16 23:36:20] playit started.
+[2026-04-17 00:37:16] Player sync complete (h5a_ti -> other).
+[2026-04-17 00:37:16] Stopped via 'stop' command. No shutdown.
+[2026-04-17 02:42:24] playit started.
+[2026-04-17 03:31:56] Player sync complete (h5a_ti -> other).
+[2026-04-17 03:31:56] Stopped via 'stop' command. No shutdown.
+[2026-04-17 13:21:39] Stopped via 'stop' command. No shutdown.

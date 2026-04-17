@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1776432093146
+  login: 1776431928257
+money: '0'
+last-account-name: PolloCulo
+logoutlocation:
+  world: 1c7af4b3-2493-4a83-95f8-b6cf6a784c5f
+  world-name: world
+  x: 1115.7787224746528
+  y: 64.76636799395752
+  z: -999.2001320354548
+  yaw: -85.95001220703125
+  pitch: -3.3000082969665527

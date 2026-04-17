@@ -1,0 +1,41 @@
+[2026/04/15 19:14:16]: §9          __             _       
+[2026/04/15 19:14:16]: §9  _ __   / /  ___   __ _(_)_ __  
+[2026/04/15 19:14:16]: §9 | '_ \ / /  / _ \ / _` | | '_ \ 
+[2026/04/15 19:14:16]: §9 | | | / /__| (_) | (_| | | | | |
+[2026/04/15 19:14:16]: §9 |_| |_\____/\___/ \__, |_|_| |_|
+[2026/04/15 19:14:16]: §9                  |___/            
+[2026/04/15 19:14:16]: §9 By: www.nickuc.com - V 10.4.27
+[2026/04/15 19:14:16]: §9 
+[2026/04/15 19:14:16]: §3[nLogin] [DEBUG] All settings were loaded in 77 ms.
+[2026/04/15 19:14:16]: §3[nLogin] [DEBUG] Loading the messages_en.yml message file...
+[2026/04/15 19:14:16]: §3[nLogin] [DEBUG] All plugin messages were loaded in 32 ms (languageByClient=false).
+[2026/04/15 19:14:16]: §3[nLogin] [DEBUG] All proxy settings were loaded in 6 ms.
+[2026/04/15 19:14:16]: §3[nLogin] [DEBUG] Loading database...
+[2026/04/15 19:14:16]: §3[nLogin] [DEBUG] Starting logger filter...
+[2026/04/15 19:14:21]: 
+[2026/04/15 19:14:21]:  §bThank you so much for choosing nLogin! §4<3
+[2026/04/15 19:14:21]: 
+[2026/04/15 19:14:21]:  §4For your safety, please read the message below:
+[2026/04/15 19:14:21]:   §cNever download nLogin from unknown sources.
+[2026/04/15 19:14:21]:   §cA modified version may contain malicious software.
+[2026/04/15 19:14:21]: 
+[2026/04/15 19:14:21]:  §3Trusted sources:
+[2026/04/15 19:14:21]:   §bwww.nickuc.com
+[2026/04/15 19:14:21]:   §bwww.github.com/nickuc
+[2026/04/15 19:14:21]:   §bOpeNLogin installer (from Spigot or GitHub)
+[2026/04/15 19:14:21]: 
+[2026/04/15 19:14:21]:  §3Official support channels:
+[2026/04/15 19:14:21]:   §bDiscord group: §fwww.nickuc.com/discord
+[2026/04/15 19:14:21]:   §bDocumentation: §fdocs.nickuc.com/nlogin/
+[2026/04/15 19:14:21]:   §bEmail: §fsupport@nickuc.com
+[2026/04/15 19:14:21]:   §bYouTube: §fyoutube.com/nickuc
+[2026/04/15 19:14:21]: 
+[2026/04/15 19:14:21]:  §eTo remove this warning, log in with "nlogin.admin" permission on the server
+[2026/04/15 19:14:21]:  §eand click the "Setup plugin" button to configure your plugin.
+[2026/04/15 19:14:21]: 
+[2026/04/15 19:15:35]: §3[nLogin] [DEBUG] The raton (127.0.0.1) player entered an incorrect password
+[2026/04/15 19:15:41]: §3[nLogin] [DEBUG] The raton (127.0.0.1) player entered an incorrect password
+[2026/04/15 19:16:14]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = '123456', `unique_id` = dfea2fde3d953b2ebeee0a7d8a305077,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$Lv7jL8dS40j6GMiJ4ZE3s.kFiK5sDb.fbkYkmM/acc1ud4gXJi5/i', `last_ip` = '127.0.0.1', `creation_date` = 2026-04-10 13:52:30.297, `last_seen` = 2026-04-15 19:16:14.104, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 24" (applied to [last_ip, last_seen, settings] columns)
+[2026/04/15 19:16:14]: [nLogin] The user 123456 has successfully logged in.
+[2026/04/15 19:25:22]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = '123456', `unique_id` = dfea2fde3d953b2ebeee0a7d8a305077,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$Lv7jL8dS40j6GMiJ4ZE3s.kFiK5sDb.fbkYkmM/acc1ud4gXJi5/i', `last_ip` = '127.0.0.1', `creation_date` = 2026-04-10 13:52:30.297, `last_seen` = 2026-04-15 19:25:22.564, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"survival","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 24" (applied to [last_seen, settings] columns)
+[2026/04/15 19:31:57]: [nLogin] Successful plugin core shutdown (took 0.00s)

@@ -1,78 +1,151 @@
-[18:57:08] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.3.0-SNAPSHOT (git-e60e2063-b399)...
-[18:57:08] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations...
-[18:57:09] [main/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use epoll channels, libdeflate (Linux x86_64) compression, OpenSSL 3.0.x (Linux x86_64) ciphers
-[18:57:09] [main/WARN] [com.velocitypowered.proxy.config.VelocityConfiguration]: The proxy is running in offline mode! This is a security risk and you will NOT receive any support!
-[18:57:09] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins...
-[18:57:09] [main/INFO] [eaglerxserver]: Loading EaglercraftXServer 1.0.8...
-[18:57:09] [main/INFO] [eaglerxserver]: (Platform: Velocity)
-[18:57:09] [main/INFO] [eaglerxserver]: Server Name: "Joputa"
-[18:57:10] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin eaglerxserver 1.0.8 by lax1dude
-[18:57:10] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin nlogin 10.4.27 by NickUC
-[18:57:10] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 2 plugins
-[18:57:10] [Velocity Async Event Executor - #0/WARN] [com.velocitypowered.proxy.network.ConnectionManager]: The server channel initializer has been replaced by java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-[18:57:10] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Enabling EaglercraftXServer 1.0.8...
-[18:57:10] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Connecting to skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
-[18:57:11] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Connected to skin cache database successfully!
-[18:57:11] [EaglercraftXServer - Task Executor #0/INFO] [eaglerxserver]: Reloaded certificate: /workspaces/eagler/velocity/plugins/eaglerxserver/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
-[18:57:11] [EaglercraftXServer - Task Executor #0/WARN] [eaglerxserver]: Update certificate was loaded: $dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
-[18:57:12] [Netty epoll Worker #0/INFO] [eaglerxserver]: You are running the latest version of EaglerXServer
-[18:57:12] [Velocity Async Event Executor - #0/INFO] [nlogin]: Successful plugin core start (took 1.18s)
-[18:57:12] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:           __             _       
-[18:57:12] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   _ __   / /  ___   __ _(_)_ __  
-[18:57:12] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  | '_ \ / /  / _ \ / _` | | '_ \ 
-[18:57:12] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  | | | / /__| (_) | (_| | | | | |
-[18:57:12] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  |_| |_\____/\___/ \__, |_|_| |_|
-[18:57:12] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:                   |___/            
-[18:57:12] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  By: www.nickuc.com - V 10.4.27
-[18:57:12] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  
-[18:57:13] [main/INFO] [com.velocitypowered.proxy.Velocity]: Done (4.92s)!
-[18:57:13] [Netty epoll Boss #0/INFO] [eaglerxserver]: Listener "listener0" injected into channel [id: 0x7a990695, L:/[0:0:0:0:0:0:0:0%0]:25577] successfully (Velocity method)
-[18:57:13] [Netty epoll Boss #0/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Listening on /[0:0:0:0:0:0:0:0%0]:25577
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Thank you so much for choosing nLogin! <3
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  For your safety, please read the message below:
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Never download nLogin from unknown sources.
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   A modified version may contain malicious software.
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Trusted sources:
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   www.nickuc.com
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   www.github.com/nickuc
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   OpeNLogin installer (from Spigot or GitHub)
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Official support channels:
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Discord group: www.nickuc.com/discord
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Documentation: docs.nickuc.com/nlogin/
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Email: support@nickuc.com
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   YouTube: youtube.com/nickuc
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  To remove this warning, log in with "nlogin.admin" permission on the server
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  and click the "Setup plugin" button to configure your plugin.
-[18:57:18] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
-[19:31:41] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Epstein (/[0:0:0:0:0:0:0:1%0]:51744) has connected
-[19:31:41] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> lobby has connected
-[19:32:15] [nLogin - Task Executor #4/INFO] [nlogin]: The user Epstein has successfully logged in.
-[19:32:16] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> survival has connected
-[19:32:16] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> lobby has disconnected
-[20:05:38] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Epstein (/[0:0:0:0:0:0:0:1%0]:51744) has disconnected
-[20:05:38] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> survival has disconnected
-[20:12:36] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Epstein (/[0:0:0:0:0:0:0:1%0]:34488) has connected
-[20:12:36] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> lobby has connected
-[20:12:45] [nLogin - Task Executor #9/INFO] [nlogin]: The user Epstein has successfully logged in.
-[20:12:45] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> survival has connected
-[20:12:45] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> lobby has disconnected
-[20:13:05] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Epstein (/[0:0:0:0:0:0:0:1%0]:34488) has disconnected
-[20:13:05] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> survival has disconnected
-[20:13:30] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Epstein (/[0:0:0:0:0:0:0:1%0]:50964) has connected
-[20:13:30] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> lobby has connected
-[20:13:38] [nLogin - Task Executor #9/INFO] [nlogin]: The user Epstein has successfully logged in.
-[20:13:39] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> survival has connected
-[20:13:39] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> lobby has disconnected
-[20:14:11] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Epstein (/[0:0:0:0:0:0:0:1%0]:50964) has disconnected
-[20:14:11] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Epstein -> survival has disconnected
-[21:03:25] [Thread-2/INFO] [com.velocitypowered.proxy.VelocityServer]: Shutting down the proxy...
-[21:03:25] [Thread-2/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Closing endpoint /0.0.0.0:25577
-[21:03:25] [Velocity Async Event Executor - #3/INFO] [eaglerxserver]: Disabling EaglercraftXServer 1.0.8...
-[21:03:25] [Velocity Async Event Executor - #3/INFO] [eaglerxserver]: Disconnecting from skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
-[21:03:25] [Velocity Async Event Executor - #3/INFO] [eaglerxserver]: Disconnected from skin cache database successfully!
-[21:03:25] [Velocity Async Event Executor - #3/INFO] [nlogin]: Successful plugin core shutdown (took 0.00s)
+[13:16:24] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.3.0-SNAPSHOT (git-e60e2063-b399)...
+[13:16:24] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations...
+[13:16:24] [main/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use epoll channels, libdeflate (Linux x86_64) compression, OpenSSL 3.0.x (Linux x86_64) ciphers
+[13:16:24] [main/WARN] [com.velocitypowered.proxy.config.VelocityConfiguration]: The proxy is running in offline mode! This is a security risk and you will NOT receive any support!
+[13:16:25] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins...
+[13:16:25] [main/INFO] [eaglerxserver]: Loading EaglercraftXServer 1.0.8...
+[13:16:25] [main/INFO] [eaglerxserver]: (Platform: Velocity)
+[13:16:25] [main/INFO] [eaglerxserver]: Server Name: "Joputa"
+[13:16:25] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin eaglerxserver 1.0.8 by lax1dude
+[13:16:25] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin luckperms 5.5.42 by Luck
+[13:16:25] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin nlogin 10.4.27 by NickUC
+[13:16:25] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 3 plugins
+[13:16:25] [Velocity Async Event Executor - #0/INFO] [luckperms]: Loading configuration...
+[13:16:26] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:         __    
+[13:16:26] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   |    |__)   LuckPerms v5.5.42
+[13:16:26] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   |___ |      Running on Velocity - Velocity
+[13:16:26] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[13:16:26] [Velocity Async Event Executor - #0/INFO] [luckperms]: Loading storage provider... [H2]
+[13:16:26] [Velocity Async Event Executor - #0/INFO] [luckperms]: Loading internal permission managers...
+[13:16:26] [Velocity Async Event Executor - #0/INFO] [luckperms]: Performing initial data load...
+[13:16:26] [Velocity Async Event Executor - #0/INFO] [luckperms]: Successfully enabled. (took 931ms)
+[13:16:26] [Velocity Async Event Executor - #0/WARN] [com.velocitypowered.proxy.network.ConnectionManager]: The server channel initializer has been replaced by java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[13:16:26] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Enabling EaglercraftXServer 1.0.8...
+[13:16:26] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Connecting to skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
+[13:16:26] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Connected to skin cache database successfully!
+[13:16:26] [EaglercraftXServer - Task Executor #0/INFO] [eaglerxserver]: Reloaded certificate: /home/rxqtzx-byte/Mserver/velocity/plugins/eaglerxserver/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+[13:16:26] [EaglercraftXServer - Task Executor #0/WARN] [eaglerxserver]: Update certificate was loaded: $dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+[13:16:27] [Netty epoll Worker #0/INFO] [eaglerxserver]: You are running the latest version of EaglerXServer
+[13:16:27] [Velocity Async Event Executor - #0/INFO] [nlogin]: Successful plugin core start (took 0.55s)
+[13:16:27] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:           __             _       
+[13:16:27] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   _ __   / /  ___   __ _(_)_ __  
+[13:16:27] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  | '_ \ / /  / _ \ / _` | | '_ \ 
+[13:16:27] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  | | | / /__| (_) | (_| | | | | |
+[13:16:27] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  |_| |_\____/\___/ \__, |_|_| |_|
+[13:16:27] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:                   |___/            
+[13:16:27] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  By: www.nickuc.com - V 10.4.27
+[13:16:27] [Velocity Async Event Executor - #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  
+[13:16:28] [Netty epoll Boss #0/INFO] [eaglerxserver]: Listener "listener0" injected into channel [id: 0xf47cf80b, L:/[0:0:0:0:0:0:0:0%0]:25577] successfully (Velocity method)
+[13:16:28] [Netty epoll Boss #0/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Listening on /[0:0:0:0:0:0:0:0%0]:25577
+[13:16:28] [main/INFO] [com.velocitypowered.proxy.Velocity]: Done (3.97s)!
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Thank you so much for choosing nLogin! <3
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  For your safety, please read the message below:
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Never download nLogin from unknown sources.
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   A modified version may contain malicious software.
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Trusted sources:
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   www.nickuc.com
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   www.github.com/nickuc
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   OpeNLogin installer (from Spigot or GitHub)
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  Official support channels:
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Discord group: www.nickuc.com/discord
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Documentation: docs.nickuc.com/nlogin/
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   Email: support@nickuc.com
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:   YouTube: youtube.com/nickuc
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  To remove this warning, log in with "nlogin.admin" permission on the server
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]:  and click the "Setup plugin" button to configure your plugin.
+[13:16:33] [nLogin - Task Executor #0/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: 
+[13:18:44] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] PolloCulo (/127.0.0.1:35264) has connected
+[13:18:44] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> lobby has connected
+[13:18:47] [nLogin - Task Executor #0/INFO] [nlogin]: The user PolloCulo has successfully logged in.
+[13:18:48] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> survival has connected
+[13:18:48] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> lobby has disconnected
+[13:18:58] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] DemTenders (/127.0.0.1:49014) has connected
+[13:18:58] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] DemTenders -> lobby has connected
+[13:19:04] [nLogin - Task Executor #0/INFO] [nlogin]: The user DemTenders has successfully logged in.
+[13:19:05] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] DemTenders -> survival has connected
+[13:19:05] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] DemTenders -> lobby has disconnected
+[13:21:30] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Max_Verstappen (/127.0.0.1:57966) has connected
+[13:21:30] [Netty epoll Worker #11/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Max_Verstappen (/127.0.0.1:57966): unable to connect to server lobby
+io.netty.channel.AbstractChannel$AnnotatedConnectException: finishConnect(..) failed: Connection refused: /127.0.0.1:65535
+Caused by: java.net.ConnectException: finishConnect(..) failed: Connection refused
+	at io.netty.channel.unix.Errors.newConnectException0(Errors.java:166) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.unix.Socket.finishConnect(Socket.java:359) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.doFinishConnect(AbstractEpollChannel.java:711) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.finishConnect(AbstractEpollChannel.java:688) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.epollOutReady(AbstractEpollChannel.java:567) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:499) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:407) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[13:21:30] [Netty epoll Worker #11/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Max_Verstappen (/127.0.0.1:57966) has disconnected: Unable to connect you to lobby. Please try again later.
+[13:21:33] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] PolloCulo (/127.0.0.1:35264): kicked from server survival: Server closed
+[13:21:33] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] PolloCulo -> survival has disconnected
+[13:21:33] [Netty epoll Worker #3/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] PolloCulo (/127.0.0.1:35264): unable to connect to server lobby
+io.netty.channel.AbstractChannel$AnnotatedConnectException: finishConnect(..) failed: Connection refused: /127.0.0.1:65535
+Caused by: java.net.ConnectException: finishConnect(..) failed: Connection refused
+	at io.netty.channel.unix.Errors.newConnectException0(Errors.java:166) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.unix.Socket.finishConnect(Socket.java:359) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.doFinishConnect(AbstractEpollChannel.java:711) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.finishConnect(AbstractEpollChannel.java:688) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.epollOutReady(AbstractEpollChannel.java:567) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:499) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:407) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[13:21:33] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] PolloCulo (/127.0.0.1:35264) has disconnected: Unable to connect you to lobby. Please try again later.
+[13:21:33] [Netty epoll Worker #7/ERROR] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] DemTenders -> survival: exception encountered in com.velocitypowered.proxy.connection.backend.BackendPlaySessionHandler@1ef88a82
+io.netty.channel.unix.Errors$NativeIoException: recvAddress(..) failed: Connection reset by peer
+[13:21:33] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] DemTenders -> survival has disconnected
+[13:21:33] [Netty epoll Worker #7/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] DemTenders (/127.0.0.1:49014): unable to connect to server lobby
+io.netty.channel.AbstractChannel$AnnotatedConnectException: finishConnect(..) failed: Connection refused: /127.0.0.1:65535
+Caused by: java.net.ConnectException: finishConnect(..) failed: Connection refused
+	at io.netty.channel.unix.Errors.newConnectException0(Errors.java:166) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.unix.Socket.finishConnect(Socket.java:359) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.doFinishConnect(AbstractEpollChannel.java:711) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.finishConnect(AbstractEpollChannel.java:688) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.epollOutReady(AbstractEpollChannel.java:567) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:499) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:407) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[13:21:33] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] DemTenders (/127.0.0.1:49014) has disconnected: Unable to connect you to lobby. Please try again later.
+[13:21:33] [Netty epoll Worker #13/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Max_Verstappen (/127.0.0.1:57970) has connected
+[13:21:34] [Netty epoll Worker #13/ERROR] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Max_Verstappen (/127.0.0.1:57970): unable to connect to server lobby
+io.netty.channel.AbstractChannel$AnnotatedConnectException: finishConnect(..) failed: Connection refused: /127.0.0.1:65535
+Caused by: java.net.ConnectException: finishConnect(..) failed: Connection refused
+	at io.netty.channel.unix.Errors.newConnectException0(Errors.java:166) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.unix.Errors.handleConnectErrno(Errors.java:131) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.unix.Socket.finishConnect(Socket.java:359) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.doFinishConnect(AbstractEpollChannel.java:711) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.finishConnect(AbstractEpollChannel.java:688) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.AbstractEpollChannel$AbstractEpollUnsafe.epollOutReady(AbstractEpollChannel.java:567) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.EpollEventLoop.processReady(EpollEventLoop.java:499) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.channel.epoll.EpollEventLoop.run(EpollEventLoop.java:407) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[velocity.jar:3.3.0-SNAPSHOT (git-e60e2063-b399)]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+[13:21:34] [Netty epoll Worker #13/INFO] [com.velocitypowered.proxy.connection.client.ConnectedPlayer]: [connected player] Max_Verstappen (/127.0.0.1:57970) has disconnected: Unable to connect you to lobby. Please try again later.
+[13:21:36] [Thread-4/INFO] [com.velocitypowered.proxy.VelocityServer]: Shutting down the proxy...
+[13:21:36] [Thread-4/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Closing endpoint /0.0.0.0:25577
+[13:21:36] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Disabling EaglercraftXServer 1.0.8...
+[13:21:36] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Disconnecting from skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
+[13:21:36] [Velocity Async Event Executor - #0/INFO] [eaglerxserver]: Disconnected from skin cache database successfully!
+[13:21:36] [Velocity Async Event Executor - #0/INFO] [nlogin]: Successful plugin core shutdown (took 0.00s)
+[13:21:36] [Velocity Async Event Executor - #0/INFO] [luckperms]: Starting shutdown process...
+[13:21:36] [Velocity Async Event Executor - #0/INFO] [luckperms]: Closing storage...
+[13:21:36] [Velocity Async Event Executor - #0/INFO] [luckperms]: Goodbye!

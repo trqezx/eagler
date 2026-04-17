@@ -1,228 +1,286 @@
-[18:57:09] [Server thread/INFO]: Starting minecraft server version 1.8.8
-[18:57:09] [Server thread/INFO]: Loading properties
-[18:57:10] [Server thread/INFO]: Default game type: SURVIVAL
-[18:57:10] [Server thread/INFO]: This server is running PandaSpigot version git-PandaSpigot-119 (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT) (Git: 858ab0f)
-[18:57:10] [Server thread/INFO]: Debug logging is disabled
-[18:57:10] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[13:16:25] [Server thread/INFO]: Starting minecraft server version 1.8.8
+[13:16:25] [Server thread/INFO]: Loading properties
+[13:16:25] [Server thread/INFO]: Default game type: SURVIVAL
+[13:16:25] [Server thread/INFO]: This server is running PandaSpigot version git-PandaSpigot-119 (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT) (Git: 858ab0f)
+[13:16:25] [Server thread/INFO]: Debug logging is disabled
+[13:16:25] [Server thread/INFO]: Server Ping Player Sample Count: 12
 
-[18:57:10] [Server thread/INFO]: Spigot Timings: true - Verbose: true - Interval: 5m - Length: 60m
-[18:57:10] [Server thread/INFO]: Using 4 threads for Netty based IO
-[18:57:10] [Server thread/INFO]: Data value allowed items: 
-[18:57:10] [Server thread/INFO]: Generating keypair
-[18:57:11] [Server thread/INFO]: Starting Minecraft server on *:25565
-[18:57:11] [Server thread/INFO]: Using default channel type
-[18:57:11] [Server thread/INFO]: Set PluginClassLoader as parallel capable
-[18:57:11] [Server thread/INFO]: [ViaVersion] Loading ViaVersion v5.8.0
-[18:57:11] [Server thread/INFO]: [ViaVersion] ViaVersion 5.8.0 is now loaded. Registering protocol transformers and injecting...
-[18:57:11] [Via-Mappingloader-1/INFO]: [ViaVersion] Loading block connection mappings ...
-[18:57:12] [Server thread/INFO]: [ViaBackwards] Loading translations...
-[18:57:12] [Server thread/INFO]: [ViaBackwards] Registering protocols...
-[18:57:12] [Server thread/ERROR]: Receiver class com.viaversion.viabackwards.protocol.v1_20_5to1_20_3.Types1_20_3 does not define or inherit an implementation of the resolved method 'abstract com.viaversion.viaversion.api.type.Type itemTemplate()' of interface com.viaversion.viaversion.api.type.types.version.VersionedTypesHolder. initializing ViaVersion v5.8.0 (Is it up to date?)
-java.lang.AbstractMethodError: Receiver class com.viaversion.viabackwards.protocol.v1_20_5to1_20_3.Types1_20_3 does not define or inherit an implementation of the resolved method 'abstract com.viaversion.viaversion.api.type.Type itemTemplate()' of interface com.viaversion.viaversion.api.type.types.version.VersionedTypesHolder.
-	at com.viaversion.viaversion.rewriter.ItemRewriter.<init>(ItemRewriter.java:68) ~[?:?]
-	at com.viaversion.viaversion.rewriter.StructuredItemRewriter.<init>(StructuredItemRewriter.java:56) ~[?:?]
-	at com.viaversion.viabackwards.api.rewriters.BackwardsStructuredItemRewriter.<init>(BackwardsStructuredItemRewriter.java:56) ~[?:?]
-	at com.viaversion.viabackwards.protocol.v1_20_5to1_20_3.rewriter.BlockItemPacketRewriter1_20_5.<init>(BlockItemPacketRewriter1_20_5.java:59) ~[?:?]
-	at com.viaversion.viabackwards.protocol.v1_20_5to1_20_3.Protocol1_20_5To1_20_3.<init>(Protocol1_20_5To1_20_3.java:74) ~[?:?]
-	at com.viaversion.viabackwards.api.ViaBackwardsPlatform.init(ViaBackwardsPlatform.java:153) ~[?:?]
-	at com.viaversion.viabackwards.api.ViaBackwardsPlatform.init(ViaBackwardsPlatform.java:84) ~[?:?]
-	at com.viaversion.viabackwards.BukkitPlugin.lambda$new$0(BukkitPlugin.java:39) ~[?:?]
-	at com.viaversion.viaversion.ViaManagerImpl.init(ViaManagerImpl.java:135) ~[?:?]
-	at com.viaversion.viaversion.ViaVersionPlugin.onLoad(ViaVersionPlugin.java:85) ~[?:?]
-	at org.bukkit.craftbukkit.v1_8_R3.CraftServer.loadPlugins(CraftServer.java:303) [patched_1.8.8.jar:git-PandaSpigot-119]
-	at net.minecraft.server.v1_8_R3.DedicatedServer.init(DedicatedServer.java:236) [patched_1.8.8.jar:git-PandaSpigot-119]
-	at net.minecraft.server.v1_8_R3.MinecraftServer.run(MinecraftServer.java:603) [patched_1.8.8.jar:git-PandaSpigot-119]
-	at net.minecraft.server.v1_8_R3.MinecraftServer.lambda$spin$0(MinecraftServer.java:133) [patched_1.8.8.jar:git-PandaSpigot-119]
-	at java.lang.Thread.run(Thread.java:1474) [?:?]
-[18:57:12] [Server thread/INFO]: [ViaBackwards] Loading ViaBackwards v5.7.2
-[18:57:12] [Server thread/INFO]: [ViaRewind] Loading ViaRewind v4.0.15
-[18:57:12] [Server thread/INFO]: [ViaRewind-Legacy-Support] Loading ViaRewind-Legacy-Support v1.5.4
-[18:57:12] [Server thread/INFO]: [ViaRewind] Enabling ViaRewind v4.0.15
-[18:57:12] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[18:57:12] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[18:57:12] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
-[18:57:12] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
-[18:57:12] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[18:57:12] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
-[18:57:12] [Server thread/INFO]: Preparing level "world"
-[18:57:12] [Server thread/INFO]: -------- World Settings For [world] --------
-[18:57:12] [Server thread/INFO]: Chunks to Grow per Tick: 650
-[18:57:12] [Server thread/INFO]: Clear tick list: false
-[18:57:12] [Server thread/INFO]: Experience Merge Radius: 3.0
-[18:57:12] [Server thread/INFO]: Anti X-Ray: true
-[18:57:12] [Server thread/INFO]: 	Engine Mode: 1
-[18:57:12] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
-[18:57:12] [Server thread/INFO]: 	Replace Blocks: [1, 5]
-[18:57:12] [Server thread/INFO]: Mob Spawn Range: 4
-[18:57:12] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[18:57:12] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[18:57:12] [Server thread/INFO]: Cane Growth Modifier: 100%
-[18:57:12] [Server thread/INFO]: Melon Growth Modifier: 100%
-[18:57:12] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[18:57:12] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[18:57:12] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[18:57:12] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[18:57:12] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[18:57:12] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
-[18:57:12] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[18:57:12] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
-[18:57:12] [Server thread/INFO]: Random Lighting Updates: false
-[18:57:12] [Server thread/INFO]: Structure Info Saving: true
-[18:57:12] [Server thread/INFO]: Sending up to 10 chunks per packet
-[18:57:12] [Server thread/INFO]: Max Entity Collisions: 8
-[18:57:12] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
-[18:57:12] [Server thread/INFO]: Max TNT Explosions: 100
-[18:57:12] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[18:57:12] [Server thread/INFO]: Item Despawn Rate: 6000
-[18:57:12] [Server thread/INFO]: Item Merge Radius: 2.5
-[18:57:12] [Server thread/INFO]: View Distance: 10
-[18:57:12] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[18:57:12] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[18:57:12] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[18:57:12] [Server thread/INFO]: -------- World Settings For [world] --------
-[18:57:12] [Server thread/INFO]: Keep spawn chunk loaded: true
-[18:57:12] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
-[18:57:12] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
-[18:57:12] [Server thread/INFO]: World async lighting: false
-[18:57:12] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
-[18:57:12] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
-[18:57:12] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
-[18:57:12] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
-[18:57:12] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
-[18:57:12] [Server thread/INFO]: Water over lava flow speed: 5
-[18:57:12] [Server thread/INFO]: Fix TNT cannons: false
-[18:57:12] [Server thread/INFO]: Allow undead horse types to be leashed: false
-[18:57:13] [Server thread/INFO]: -------- World Settings For [world_nether] --------
-[18:57:13] [Server thread/INFO]: Chunks to Grow per Tick: 650
-[18:57:13] [Server thread/INFO]: Clear tick list: false
-[18:57:13] [Server thread/INFO]: Experience Merge Radius: 3.0
-[18:57:13] [Server thread/INFO]: Anti X-Ray: true
-[18:57:13] [Server thread/INFO]: 	Engine Mode: 1
-[18:57:13] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
-[18:57:13] [Server thread/INFO]: 	Replace Blocks: [1, 5]
-[18:57:13] [Server thread/INFO]: Mob Spawn Range: 4
-[18:57:13] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[18:57:13] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Cane Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Melon Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
-[18:57:13] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[18:57:13] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
-[18:57:13] [Server thread/INFO]: Random Lighting Updates: false
-[18:57:13] [Server thread/INFO]: Structure Info Saving: true
-[18:57:13] [Server thread/INFO]: Sending up to 10 chunks per packet
-[18:57:13] [Server thread/INFO]: Max Entity Collisions: 8
-[18:57:13] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
-[18:57:13] [Server thread/INFO]: Max TNT Explosions: 100
-[18:57:13] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[18:57:13] [Server thread/INFO]: Item Despawn Rate: 6000
-[18:57:13] [Server thread/INFO]: Item Merge Radius: 2.5
-[18:57:13] [Server thread/INFO]: View Distance: 10
-[18:57:13] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[18:57:13] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[18:57:13] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[18:57:13] [Server thread/INFO]: -------- World Settings For [world_nether] --------
-[18:57:13] [Server thread/INFO]: Keep spawn chunk loaded: true
-[18:57:13] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
-[18:57:13] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
-[18:57:13] [Server thread/INFO]: World async lighting: false
-[18:57:13] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
-[18:57:13] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
-[18:57:13] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
-[18:57:13] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
-[18:57:13] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
-[18:57:13] [Server thread/INFO]: Water over lava flow speed: 5
-[18:57:13] [Server thread/INFO]: Fix TNT cannons: false
-[18:57:13] [Server thread/INFO]: Allow undead horse types to be leashed: false
-[18:57:13] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
-[18:57:13] [Server thread/INFO]: Chunks to Grow per Tick: 650
-[18:57:13] [Server thread/INFO]: Clear tick list: false
-[18:57:13] [Server thread/INFO]: Experience Merge Radius: 3.0
-[18:57:13] [Server thread/INFO]: Anti X-Ray: true
-[18:57:13] [Server thread/INFO]: 	Engine Mode: 1
-[18:57:13] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
-[18:57:13] [Server thread/INFO]: 	Replace Blocks: [1, 5]
-[18:57:13] [Server thread/INFO]: Mob Spawn Range: 4
-[18:57:13] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[18:57:13] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Cane Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Melon Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[18:57:13] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
-[18:57:13] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[18:57:13] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
-[18:57:13] [Server thread/INFO]: Random Lighting Updates: false
-[18:57:13] [Server thread/INFO]: Structure Info Saving: true
-[18:57:13] [Server thread/INFO]: Sending up to 10 chunks per packet
-[18:57:13] [Server thread/INFO]: Max Entity Collisions: 8
-[18:57:13] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
-[18:57:13] [Server thread/INFO]: Max TNT Explosions: 100
-[18:57:13] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[18:57:13] [Server thread/INFO]: Item Despawn Rate: 6000
-[18:57:13] [Server thread/INFO]: Item Merge Radius: 2.5
-[18:57:13] [Server thread/INFO]: View Distance: 10
-[18:57:13] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[18:57:13] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[18:57:13] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[18:57:13] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
-[18:57:13] [Server thread/INFO]: Keep spawn chunk loaded: true
-[18:57:13] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
-[18:57:13] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
-[18:57:13] [Server thread/INFO]: World async lighting: false
-[18:57:13] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
-[18:57:13] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
-[18:57:13] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
-[18:57:13] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
-[18:57:13] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
-[18:57:13] [Server thread/INFO]: Water over lava flow speed: 5
-[18:57:13] [Server thread/INFO]: Fix TNT cannons: false
-[18:57:13] [Server thread/INFO]: Allow undead horse types to be leashed: false
-[18:57:13] [Server thread/INFO]: Preparing start region for level 0 (Seed: 8733100034230222325)
-[18:57:14] [Server thread/INFO]: Preparing spawn area: 87%
-[18:57:14] [Server thread/INFO]: Preparing start region for level 1 (Seed: 8733100034230222325)
-[18:57:14] [Server thread/INFO]: Preparing start region for level 2 (Seed: 8733100034230222325)
-[18:57:14] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.8.0
-[18:57:14] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.7.2
-[18:57:14] [Server thread/INFO]: [ViaRewind-Legacy-Support] Enabling ViaRewind-Legacy-Support v1.5.4
-[18:57:14] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[18:57:14] [Server thread/INFO]: Done (1.911s)! For help, type "help" or "?"
-[18:57:14] [Server thread/INFO]: Timings Reset
-[18:57:14] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.8.x (47)
-[18:57:14] [Server thread/WARN]: [ViaVersion] This version of Minecraft is extremely outdated and support for it has reached its end of life. You will still be able to run Via on this Minecraft version, but we will prioritize issues with legacy Minecraft versions less. Please consider updating to give your players a better experience and to avoid issues that have long been fixed.
-[18:57:14] [Craft Scheduler Thread - 0/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
-[18:57:15] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.8.1, you're on: 5.8.0
-[19:32:16] [User Authenticator #1/INFO]: UUID of player Epstein is 52ac8270-88bd-3638-a0c7-2d3aa9168b6f
-[19:32:16] [Server thread/INFO]: Epstein[/[0:0:0:0:0:0:0:1]:33902] logged in with entity id 256 at ([world]148.01498380934007, 19.0, 241.67397920152504)
-[19:32:30] [Server thread/WARN]: Epstein moved wrongly!
-[20:05:38] [Server thread/INFO]: Epstein lost connection: Disconnected
-[20:05:38] [Server thread/INFO]: Epstein left the game.
-[20:12:45] [User Authenticator #2/INFO]: UUID of player Epstein is 52ac8270-88bd-3638-a0c7-2d3aa9168b6f
-[20:12:45] [Server thread/INFO]: Epstein[/[0:0:0:0:0:0:0:1]:52024] logged in with entity id 3875 at ([world]127.33603109641962, 64.0, 237.69999998807907)
-[20:13:05] [Server thread/INFO]: Epstein lost connection: Disconnected
-[20:13:05] [Server thread/INFO]: Epstein left the game.
-[20:13:39] [User Authenticator #2/INFO]: UUID of player Epstein is 52ac8270-88bd-3638-a0c7-2d3aa9168b6f
-[20:13:39] [Server thread/INFO]: Epstein[/[0:0:0:0:0:0:0:1]:45904] logged in with entity id 4013 at ([world]118.68359092476186, 69.0, 220.7960131219074)
-[20:14:11] [Server thread/INFO]: Epstein lost connection: Disconnected
-[20:14:11] [Server thread/INFO]: Epstein left the game.
-[21:03:22] [Server thread/INFO]: Stopping the server
-[21:03:22] [Server thread/INFO]: Stopping server
-[21:03:22] [Server thread/INFO]: [ViaRewind-Legacy-Support] Disabling ViaRewind-Legacy-Support v1.5.4
-[21:03:22] [Server thread/INFO]: [ViaRewind] Disabling ViaRewind v4.0.15
-[21:03:22] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.7.2
-[21:03:22] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.8.0
-[21:03:22] [Server thread/INFO]: [ViaVersion] ViaVersion is disabling. If this is a reload and you experience issues, please reboot instead.
-[21:03:22] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
-[21:03:22] [Server thread/INFO]: Saving players
-[21:03:22] [Server thread/INFO]: Saving worlds
-[21:03:22] [Server thread/INFO]: Saving chunks for level 'world'/Overworld
-[21:03:22] [Server thread/INFO]: Saving chunks for level 'world_nether'/Nether
-[21:03:22] [Server thread/INFO]: Saving chunks for level 'world_the_end'/The End
+[13:16:25] [Server thread/INFO]: Spigot Timings: true - Verbose: true - Interval: 5m - Length: 60m
+[13:16:25] [Server thread/INFO]: Using 4 threads for Netty based IO
+[13:16:25] [Server thread/INFO]: Data value allowed items: 
+[13:16:25] [Server thread/INFO]: Generating keypair
+[13:16:25] [Server thread/INFO]: Starting Minecraft server on *:25565
+[13:16:25] [Server thread/INFO]: Using default channel type
+[13:16:26] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[13:16:26] [Server thread/INFO]: [ViaVersion] Loading ViaVersion v5.8.1
+[13:16:26] [Server thread/INFO]: [ViaVersion] ViaVersion 5.8.1 is now loaded. Registering protocol transformers and injecting...
+[13:16:26] [Via-Mappingloader-1/INFO]: [ViaVersion] Loading block connection mappings ...
+[13:16:27] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[13:16:27] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[13:16:27] [Server thread/INFO]: [ViaRewind] Registering protocols...
+[13:16:27] [Server thread/INFO]: [ViaBackwards] Loading ViaBackwards v5.8.1
+[13:16:27] [Server thread/INFO]: [PlaceholderAPI] Loading PlaceholderAPI v2.12.2
+[13:16:27] [Server thread/INFO]: [ViaRewind] Loading ViaRewind v4.0.15
+[13:16:27] [Server thread/INFO]: [ViaRewind-Legacy-Support] Loading ViaRewind-Legacy-Support v1.5.4
+[13:16:27] [Server thread/INFO]: [LuckPerms] Loading LuckPerms v5.5.42
+[13:16:28] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[13:16:28] [Server thread/INFO]: [Vault] Loading Vault v1.7.3-b131
+[13:16:28] [Server thread/INFO]: [TAB] Loading TAB v6.0.1
+[13:16:28] [Server thread/INFO]: [Essentials] Loading Essentials v2.21.2
+[13:16:28] [Server thread/INFO]: [EssentialsChat] Loading EssentialsChat v2.21.2
+[13:16:28] [Server thread/INFO]: [ViaRewind] Enabling ViaRewind v4.0.15
+[13:16:28] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.42
+[13:16:28] [Server thread/INFO]:         __    
+[13:16:28] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.42
+[13:16:28] [Server thread/INFO]:   |___ |      Running on Bukkit - PandaSpigot
+[13:16:28] [Server thread/INFO]: 
+[13:16:28] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[13:16:28] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[13:16:28] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[13:16:28] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 603ms)
+[13:16:28] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[13:16:28] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[13:16:28] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[13:16:28] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[13:16:28] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[13:16:28] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[13:16:28] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[13:16:28] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[13:16:28] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
+[13:16:28] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[13:16:28] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[13:16:28] [Server thread/INFO]: Preparing level "world"
+[13:16:28] [Server thread/INFO]: -------- World Settings For [world] --------
+[13:16:28] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[13:16:28] [Server thread/INFO]: Clear tick list: false
+[13:16:28] [Server thread/INFO]: Experience Merge Radius: 3.0
+[13:16:28] [Server thread/INFO]: Mob Spawn Range: 4
+[13:16:28] [Server thread/INFO]: Anti X-Ray: true
+[13:16:28] [Server thread/INFO]: 	Engine Mode: 1
+[13:16:28] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[13:16:28] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[13:16:28] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[13:16:28] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Cane Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Melon Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[13:16:28] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[13:16:28] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[13:16:28] [Server thread/INFO]: Random Lighting Updates: false
+[13:16:28] [Server thread/INFO]: Structure Info Saving: true
+[13:16:28] [Server thread/INFO]: Sending up to 10 chunks per packet
+[13:16:28] [Server thread/INFO]: Max Entity Collisions: 8
+[13:16:28] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[13:16:28] [Server thread/INFO]: Max TNT Explosions: 100
+[13:16:28] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[13:16:28] [Server thread/INFO]: Item Despawn Rate: 6000
+[13:16:28] [Server thread/INFO]: Item Merge Radius: 2.5
+[13:16:28] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[13:16:28] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[13:16:28] [Server thread/INFO]: View Distance: 10
+[13:16:28] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[13:16:28] [Server thread/INFO]: -------- World Settings For [world] --------
+[13:16:28] [Server thread/INFO]: Keep spawn chunk loaded: true
+[13:16:28] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[13:16:28] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[13:16:28] [Server thread/INFO]: World async lighting: false
+[13:16:28] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[13:16:28] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[13:16:28] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[13:16:28] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[13:16:28] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[13:16:28] [Server thread/INFO]: Water over lava flow speed: 5
+[13:16:28] [Server thread/INFO]: Fix TNT cannons: false
+[13:16:28] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[13:16:28] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[13:16:28] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[13:16:28] [Server thread/INFO]: Clear tick list: false
+[13:16:28] [Server thread/INFO]: Experience Merge Radius: 3.0
+[13:16:28] [Server thread/INFO]: Mob Spawn Range: 4
+[13:16:28] [Server thread/INFO]: Anti X-Ray: true
+[13:16:28] [Server thread/INFO]: 	Engine Mode: 1
+[13:16:28] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[13:16:28] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[13:16:28] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[13:16:28] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Cane Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Melon Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[13:16:28] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[13:16:28] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[13:16:28] [Server thread/INFO]: Random Lighting Updates: false
+[13:16:28] [Server thread/INFO]: Structure Info Saving: true
+[13:16:28] [Server thread/INFO]: Sending up to 10 chunks per packet
+[13:16:28] [Server thread/INFO]: Max Entity Collisions: 8
+[13:16:28] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[13:16:28] [Server thread/INFO]: Max TNT Explosions: 100
+[13:16:28] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[13:16:28] [Server thread/INFO]: Item Despawn Rate: 6000
+[13:16:28] [Server thread/INFO]: Item Merge Radius: 2.5
+[13:16:28] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[13:16:28] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[13:16:28] [Server thread/INFO]: View Distance: 10
+[13:16:28] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[13:16:28] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[13:16:28] [Server thread/INFO]: Keep spawn chunk loaded: true
+[13:16:28] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[13:16:28] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[13:16:28] [Server thread/INFO]: World async lighting: false
+[13:16:28] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[13:16:28] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[13:16:28] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[13:16:28] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[13:16:28] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[13:16:28] [Server thread/INFO]: Water over lava flow speed: 5
+[13:16:28] [Server thread/INFO]: Fix TNT cannons: false
+[13:16:28] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[13:16:28] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[13:16:28] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[13:16:28] [Server thread/INFO]: Clear tick list: false
+[13:16:28] [Server thread/INFO]: Experience Merge Radius: 3.0
+[13:16:28] [Server thread/INFO]: Mob Spawn Range: 4
+[13:16:28] [Server thread/INFO]: Anti X-Ray: true
+[13:16:28] [Server thread/INFO]: 	Engine Mode: 1
+[13:16:28] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[13:16:28] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[13:16:28] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[13:16:28] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Cane Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Melon Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[13:16:28] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[13:16:28] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[13:16:28] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[13:16:28] [Server thread/INFO]: Random Lighting Updates: false
+[13:16:28] [Server thread/INFO]: Structure Info Saving: true
+[13:16:28] [Server thread/INFO]: Sending up to 10 chunks per packet
+[13:16:28] [Server thread/INFO]: Max Entity Collisions: 8
+[13:16:28] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[13:16:28] [Server thread/INFO]: Max TNT Explosions: 100
+[13:16:28] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[13:16:28] [Server thread/INFO]: Item Despawn Rate: 6000
+[13:16:28] [Server thread/INFO]: Item Merge Radius: 2.5
+[13:16:28] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[13:16:28] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[13:16:28] [Server thread/INFO]: View Distance: 10
+[13:16:28] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[13:16:28] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[13:16:28] [Server thread/INFO]: Keep spawn chunk loaded: true
+[13:16:28] [Server thread/INFO]: WorldServer TickNextTick cap set at 10000
+[13:16:28] [Server thread/INFO]: WorldServer TickNextTickList cap always processes redstone: false
+[13:16:28] [Server thread/INFO]: World async lighting: false
+[13:16:28] [Server thread/INFO]: Living Entity Despawn Ranges:  Soft: 32 Hard: 128
+[13:16:28] [Server thread/INFO]: Player blocking damage multiplier set to 0.5
+[13:16:28] [Server thread/INFO]: Remove invalid mob spawner tile entities: true
+[13:16:28] [Server thread/INFO]: Squids will spawn between Y: 45.0 and Y: 63.0
+[13:16:28] [Server thread/INFO]: Max height for cactus growth 3. Max height for reed growth 3
+[13:16:28] [Server thread/INFO]: Water over lava flow speed: 5
+[13:16:28] [Server thread/INFO]: Fix TNT cannons: false
+[13:16:28] [Server thread/INFO]: Allow undead horse types to be leashed: false
+[13:16:28] [Server thread/INFO]: Preparing start region for level 0 (Seed: 8733100034230222325)
+[13:16:29] [Server thread/INFO]: Preparing start region for level 1 (Seed: 8733100034230222325)
+[13:16:29] [Server thread/INFO]: Preparing start region for level 2 (Seed: 8733100034230222325)
+[13:16:30] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.8.1
+[13:16:30] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.8.1
+[13:16:30] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.2
+[13:16:30] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[13:16:30] [Server thread/INFO]: [ViaRewind-Legacy-Support] Enabling ViaRewind-Legacy-Support v1.5.4
+[13:16:30] [Server thread/INFO]: [TAB] Enabling TAB v6.0.1
+[13:16:30] [Server thread/INFO]: [TAB] Found NMS implementation: me.neznamy.tab.platforms.bukkit.v1_8_R3.NMSImplementationProvider
+[13:16:30] [Server thread/INFO]: [TAB] Enabled in 97ms
+[13:16:30] [Server thread/INFO]: [Essentials] Enabling Essentials v2.21.2
+[13:16:30] [Server thread/INFO]: You are running a server with limited API functionality. EssentialsX will still work, but certain features may be disabled.
+[13:16:30] [Server thread/INFO]: Attempting to convert old kits in config.yml to new kits.yml
+[13:16:30] [Server thread/INFO]: No kits found to migrate.
+[13:16:30] [Server thread/INFO]: No provider found for TickCountProvider, but it is nullable
+[13:16:30] [Server thread/INFO]: Selected 1.8 Spawn Egg Provider as the provider for SpawnEggProvider
+[13:16:30] [Server thread/INFO]: Selected Fixed Height World Info Provider as the provider for WorldInfoProvider
+[13:16:30] [Server thread/INFO]: Selected Reflection Known Commands Provider as the provider for KnownCommandsProvider
+[13:16:30] [Server thread/INFO]: Selected Paper Serialization Provider as the provider for SerializationProvider
+[13:16:30] [Server thread/INFO]: Selected Reflection Persistent Data Container Provider as the provider for PersistentDataProvider
+[13:16:30] [Server thread/INFO]: Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[13:16:30] [Server thread/INFO]: Selected Reflection Sync Commands Provider as the provider for SyncCommandsProvider
+[13:16:30] [Server thread/INFO]: No provider found for ContainerProvider, but it is nullable
+[13:16:30] [Server thread/INFO]: No provider found for MaterialTagProvider, but it is nullable
+[13:16:30] [Server thread/INFO]: Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[13:16:30] [Server thread/INFO]: Selected Legacy Player Locale Provider as the provider for PlayerLocaleProvider
+[13:16:30] [Server thread/INFO]: Selected Reflection Spawner Block Provider as the provider for SpawnerBlockProvider
+[13:16:30] [Server thread/INFO]: Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[13:16:30] [Server thread/INFO]: Selected Legacy InventoryView Abstract Class ABI Provider as the provider for InventoryViewProvider
+[13:16:30] [Server thread/INFO]: Selected Legacy 1.8 Potion Meta Provider as the provider for PotionMetaProvider
+[13:16:30] [Server thread/INFO]: No provider found for SignDataProvider, but it is nullable
+[13:16:30] [Server thread/INFO]: Selected Legacy Damage Event Provider as the provider for DamageEventProvider
+[13:16:30] [Server thread/INFO]: Selected Legacy Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[13:16:30] [Server thread/INFO]: No provider found for BiomeKeyProvider, but it is nullable
+[13:16:30] [Server thread/INFO]: Selected Reflection Server State Provider as the provider for ServerStateProvider
+[13:16:30] [Server thread/INFO]: Selected Legacy Banner Meta Provider as the provider for BannerDataProvider
+[13:16:30] [Server thread/INFO]: Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[13:16:30] [Server thread/INFO]: Loaded 853 items from items.csv.
+[13:16:30] [Server thread/INFO]: Using locale en
+[13:16:30] [Server thread/INFO]: ServerListPingEvent: Spigot iterator API
+[13:16:30] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[13:16:30] [Server thread/INFO]: [Vault] [Economy] Essentials Economy hooked.
+[13:16:30] [Server thread/INFO]: Using Vault based permissions (LuckPerms)
+[13:16:30] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat v2.21.2
+[13:16:30] [Server thread/INFO]: Starting Metrics. Opt-out using the global bStats config.
+[13:16:30] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[13:16:30] [Server thread/INFO]: Done (1.948s)! For help, type "help" or "?"
+[13:16:30] [Server thread/INFO]: Timings Reset
+[13:16:30] [Craft Scheduler Thread - 1/INFO]: Fetching version information...
+[13:16:30] [Server thread/INFO]: Essentials found a compatible payment resolution method: Vault Compatibility Layer (v1.7.3-b131)!
+[13:16:30] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.8.x (47)
+[13:16:30] [Server thread/WARN]: [ViaVersion] This version of Minecraft is extremely outdated and support for it has reached its end of life. You will still be able to run Via on this Minecraft version, but we will prioritize issues with legacy Minecraft versions less. Please consider updating to give your players a better experience and to avoid issues that have long been fixed.
+[13:16:30] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[13:16:30] [Craft Scheduler Thread - 4/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[13:16:30] [Craft Scheduler Thread - 5/INFO]: [Vault] Checking for Updates ... 
+[13:16:30] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+[13:16:30] [Server thread/INFO]: 1 placeholder hook(s) registered!
+[13:16:30] [Craft Scheduler Thread - 5/INFO]: [Vault] No new version available
+[13:18:48] [User Authenticator #1/INFO]: UUID of player PolloCulo is c33243a9-d762-32c8-92c9-24d8e1a9b683
+[13:18:48] [Server thread/INFO]: PolloCulo[/127.0.0.1:46312] logged in with entity id 145 at ([world]1210.2382594010644, 72.0, -901.8067745863174)
+[13:18:50] [Server thread/INFO]: PolloCulo issued server command: /
+[13:19:00] [Async Chat Thread - #0/INFO]: [⍑ᔑℸ ᒷ リ╎⊣⊣ᒷ∷ᓭ] PolloCulo: .
+[13:19:05] [User Authenticator #1/INFO]: UUID of player DemTenders is 0e100a31-fdcb-32f5-8689-776a44a3a90c
+[13:19:05] [Server thread/INFO]: DemTenders[/127.0.0.1:50460] logged in with entity id 349 at ([world]604.9304562278508, 15.0, -511.14539130136393)
+[13:21:33] [Server thread/INFO]: Stopping the server
+[13:21:33] [Server thread/INFO]: Stopping server
+[13:21:33] [Server thread/INFO]: Disabling EssentialsChat v2.21.2
+[13:21:33] [Server thread/INFO]: Disabling Essentials v2.21.2
+[13:21:33] [Server thread/INFO]: [Vault] [Economy] Essentials Economy unhooked.
+[13:21:33] [Server thread/INFO]: [TAB] Disabling TAB v6.0.1
+[13:21:33] [Server thread/INFO]: [TAB] Disabled in 1ms
+[13:21:33] [Server thread/INFO]: [Vault] Disabling Vault v1.7.3-b131
+[13:21:33] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.42
+[13:21:33] [Server thread/INFO]: [PlaceholderAPI] Unregistered placeholder expansion luckperms
+[13:21:33] [Server thread/INFO]: [PlaceholderAPI] Reason: required plugin LuckPerms was disabled.
+[13:21:33] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[13:21:33] [Server thread/INFO]: [LuckPerms] Closing storage...
+[13:21:33] [Server thread/INFO]: [LuckPerms] Goodbye!
+[13:21:33] [Server thread/INFO]: [ViaRewind-Legacy-Support] Disabling ViaRewind-Legacy-Support v1.5.4
+[13:21:33] [Server thread/INFO]: [ViaRewind] Disabling ViaRewind v4.0.15
+[13:21:33] [Server thread/INFO]: [PlaceholderAPI] Disabling PlaceholderAPI v2.12.2
+[13:21:33] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.8.1
+[13:21:33] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.8.1
+[13:21:33] [Server thread/INFO]: [ViaVersion] ViaVersion is disabling. If this is a reload and you experience issues, please reboot instead.
+[13:21:33] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[13:21:33] [Server thread/INFO]: Saving players
+[13:21:33] [Server thread/INFO]: PolloCulo lost connection: Server closed
+[13:21:33] [Server thread/INFO]: PolloCulo left the game.
+[13:21:33] [Server thread/INFO]: Saving worlds
+[13:21:33] [Server thread/INFO]: Saving chunks for level 'world'/Overworld
+[13:21:33] [Server thread/INFO]: Saving chunks for level 'world_nether'/Nether
+[13:21:33] [Server thread/INFO]: Saving chunks for level 'world_the_end'/The End

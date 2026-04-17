@@ -1,0 +1,30 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 127.0.0.1
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1776304313435
+  login: 1776301579190
+money: '0'
+last-account-name: TEQUILA
+logoutlocation:
+  world: 1c7af4b3-2493-4a83-95f8-b6cf6a784c5f
+  world-name: world
+  x: 1210.939243118118
+  y: 70.0
+  z: -921.6208102203902
+  yaw: 252.0849609375
+  pitch: -40.35000991821289
